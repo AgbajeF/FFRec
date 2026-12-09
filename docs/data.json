@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T22:19:43.989592+00:00",
- "generated_et": "Tue 5:19 PM ET",
+ "generated_at": "2026-12-09T07:05:41.619476+00:00",
+ "generated_et": "Wed 2:05 AM ET",
  "mode": "free_agent",
  "list_type": "free_agent",
  "badge": {
@@ -56,15 +56,10 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 1,388,296 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 1,821,056 Sleeper leagues in the last day.",
    "drop": "HOU D/ST (DEF)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": "2026-12-08T13:15:34.990000+00:00",
    "trending_spike": true,
    "opportunity": false,
@@ -98,13 +93,70 @@
     ],
     "proj": 8.5,
     "avg": 12.8,
-    "adds_24h": 1388296,
+    "adds_24h": 1821056,
     "opponent": "@ NYJ",
-    "score": 60.0
+    "score": 59.8
    }
   },
   {
    "rank": 2,
+   "player_id": "6130",
+   "name": "Devin Singletary",
+   "pos": "RB",
+   "team": "NYG",
+   "injury": null,
+   "availability": "waivers",
+   "availability_label": "On waivers: claim by Thu 3:00 AM ET",
+   "claim_by": "2026-12-10T03:00:00-05:00",
+   "reason": "Starter Cam Skattebo was ruled Out (Calf) Monday; Singletary is next on the depth chart.",
+   "drop": "HOU D/ST (DEF)",
+   "advice": "Bid $1\u2013$3 (4\u201310% of your $29 left)",
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
+   "news_iso": "2026-12-07T21:30:46.496000+00:00",
+   "trending_spike": false,
+   "opportunity": true,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 11,
+      "pts": 1.5,
+      "snap": 16,
+      "targets": 1,
+      "carries": 1,
+      "rz": 0
+     },
+     {
+      "week": 12,
+      "pts": 2.9,
+      "snap": 46,
+      "targets": 1,
+      "carries": 8,
+      "rz": 3
+     },
+     {
+      "week": 13,
+      "pts": 10.2,
+      "snap": 78,
+      "targets": 2,
+      "carries": 8,
+      "rz": 3
+     }
+    ],
+    "proj": 2.4,
+    "avg": 4.9,
+    "adds_24h": 0,
+    "opponent": "@ SEA",
+    "score": 58.1
+   }
+  },
+  {
+   "rank": 3,
    "player_id": "13299",
    "name": "Nate Boerkircher",
    "pos": "TE",
@@ -118,8 +170,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "new",
-     "text": "NEW"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -161,7 +213,7 @@
    }
   },
   {
-   "rank": 3,
+   "rank": 4,
    "player_id": "1339",
    "name": "Zach Ertz",
    "pos": "TE",
@@ -175,8 +227,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "new",
-     "text": "NEW"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -218,7 +270,7 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 5,
    "player_id": "13394",
    "name": "Josh Cameron",
    "pos": "WR",
@@ -232,8 +284,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "new",
-     "text": "NEW"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -275,7 +327,7 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 6,
    "player_id": "12718",
    "name": "Konata Mumpfield",
    "pos": "WR",
@@ -289,8 +341,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "up",
-     "text": "\u25b2 moved up"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -316,15 +368,15 @@
       "rz": 0
      }
     ],
-    "proj": 7.7,
+    "proj": 7.8,
     "avg": 6.8,
-    "adds_24h": 63909,
+    "adds_24h": 108333,
     "opponent": "@ SF",
-    "score": 51.4
+    "score": 51.7
    }
   },
   {
-   "rank": 6,
+   "rank": 7,
    "player_id": "11603",
    "name": "AJ Barner",
    "pos": "TE",
@@ -333,7 +385,7 @@
    "availability": "waivers",
    "availability_label": "On waivers: claim by Thu 3:00 AM ET",
    "claim_by": "2026-12-10T03:00:00-05:00",
-   "reason": "Trending: likely news. Added in 169,866 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 162,552 Sleeper leagues in the last day.",
    "drop": "HOU D/ST (DEF)",
    "advice": "Bid $1\u2013$3 (4\u201310% of your $29 left)",
    "tags": [
@@ -365,60 +417,11 @@
       "rz": 3
      }
     ],
-    "proj": 5.4,
+    "proj": 5.3,
     "avg": 9.9,
-    "adds_24h": 169866,
+    "adds_24h": 162552,
     "opponent": "vs NYG",
-    "score": 51.4
-   }
-  },
-  {
-   "rank": 7,
-   "player_id": "10213",
-   "name": "Tre Tucker",
-   "pos": "WR",
-   "team": "LV",
-   "injury": null,
-   "availability": "waivers",
-   "availability_label": "On waivers: claim by Thu 3:00 AM ET",
-   "claim_by": "2026-12-10T03:00:00-05:00",
-   "reason": "Locked-in role: 67% of snaps and 14% target share last week, averaging 4.5 pts in your scoring.",
-   "drop": "HOU D/ST (DEF)",
-   "advice": "Bid $0\u2013$2 (1\u20134% of your $29 left)",
-   "tags": [
-    {
-     "kind": "new",
-     "text": "NEW"
-    }
-   ],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 11,
-      "pts": 6.0,
-      "snap": 80,
-      "targets": 10,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 12,
-      "pts": 2.9,
-      "snap": 67,
-      "targets": 2,
-      "carries": 0,
-      "rz": 0
-     }
-    ],
-    "proj": 8.2,
-    "avg": 4.5,
-    "adds_24h": 58890,
-    "opponent": "vs LAC",
-    "score": 47.2
+    "score": 51.0
    }
   },
   {
@@ -434,12 +437,7 @@
    "reason": "Locked-in role: 80% of snaps and 18% target share last week, averaging 4.9 pts in your scoring.",
    "drop": "HOU D/ST (DEF)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "new",
-     "text": "NEW"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -471,15 +469,64 @@
       "rz": 1
      }
     ],
-    "proj": 5.7,
+    "proj": 5.8,
     "avg": 4.9,
-    "adds_24h": 37842,
+    "adds_24h": 66206,
     "opponent": "@ WAS",
-    "score": 47.1
+    "score": 47.5
    }
   },
   {
    "rank": 9,
+   "player_id": "10213",
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "team": "LV",
+   "injury": null,
+   "availability": "waivers",
+   "availability_label": "On waivers: claim by Thu 3:00 AM ET",
+   "claim_by": "2026-12-10T03:00:00-05:00",
+   "reason": "Locked-in role: 67% of snaps and 14% target share last week, averaging 4.5 pts in your scoring.",
+   "drop": "HOU D/ST (DEF)",
+   "advice": "Bid $0\u2013$2 (1\u20134% of your $29 left)",
+   "tags": [
+    {
+     "kind": "down",
+     "text": "\u25bc moved down"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": "9487",
+   "stats": {
+    "weeks": [
+     {
+      "week": 11,
+      "pts": 6.0,
+      "snap": 80,
+      "targets": 10,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 12,
+      "pts": 2.9,
+      "snap": 67,
+      "targets": 2,
+      "carries": 0,
+      "rz": 0
+     }
+    ],
+    "proj": 8.2,
+    "avg": 4.5,
+    "adds_24h": 84846,
+    "opponent": "vs LAC",
+    "score": 47.2
+   }
+  },
+  {
+   "rank": 10,
    "player_id": "12520",
    "name": "Xavier Restrepo",
    "pos": "WR",
@@ -493,8 +540,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "new",
-     "text": "NEW"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -528,15 +575,15 @@
       "rz": 2
      }
     ],
-    "proj": 6.3,
+    "proj": 6.2,
     "avg": 3.5,
-    "adds_24h": 70534,
+    "adds_24h": 157248,
     "opponent": "@ DET",
-    "score": 47.0
+    "score": 47.1
    }
   },
   {
-   "rank": 10,
+   "rank": 11,
    "player_id": "11628",
    "name": "Marvin Harrison Jr.",
    "pos": "WR",
@@ -550,8 +597,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "new",
-     "text": "NEW"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -579,13 +626,13 @@
     ],
     "proj": 6.2,
     "avg": 10.6,
-    "adds_24h": 45936,
+    "adds_24h": 68156,
     "opponent": "@ WAS",
-    "score": 46.7
+    "score": 46.8
    }
   },
   {
-   "rank": 11,
+   "rank": 12,
    "player_id": "8111",
    "name": "Cade Otton",
    "pos": "TE",
@@ -599,8 +646,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "up",
-     "text": "\u25b2 moved up"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -636,13 +683,62 @@
     ],
     "proj": 5.5,
     "avg": 5.9,
-    "adds_24h": 77316,
+    "adds_24h": 103656,
     "opponent": "@ BAL",
     "score": 46.4
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
+   "player_id": "11762",
+   "name": "Anthony Gould",
+   "pos": "WR",
+   "team": "IND",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Projects 6.0 pts next week @ PHI in your scoring.",
+   "drop": "HOU D/ST (DEF)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": "9487",
+   "stats": {
+    "weeks": [
+     {
+      "week": 11,
+      "pts": 5.8,
+      "snap": 58,
+      "targets": 3,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 12,
+      "pts": 7.1,
+      "snap": 66,
+      "targets": 2,
+      "carries": 0,
+      "rz": 0
+     }
+    ],
+    "proj": 6.0,
+    "avg": 6.4,
+    "adds_24h": 50918,
+    "opponent": "@ PHI",
+    "score": 44.9
+   }
+  },
+  {
+   "rank": 14,
    "player_id": "9484",
    "name": "Tucker Kraft",
    "pos": "TE",
@@ -656,8 +752,8 @@
    "advice": "Bid $0\u2013$2 (1\u20134% of your $29 left)",
    "tags": [
     {
-     "kind": "new",
-     "text": "NEW"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -691,7 +787,7 @@
    }
   },
   {
-   "rank": 13,
+   "rank": 15,
    "player_id": "13421",
    "name": "Eli Raridon",
    "pos": "TE",
@@ -700,7 +796,7 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 133,287 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 191,366 Sleeper leagues in the last day.",
    "drop": "HOU D/ST (DEF)",
    "advice": "No bid needed. Add him directly.",
    "tags": [
@@ -734,13 +830,62 @@
     ],
     "proj": 4.4,
     "avg": 11.0,
-    "adds_24h": 133287,
+    "adds_24h": 191366,
     "opponent": "vs MIN",
     "score": 40.9
    }
   },
   {
-   "rank": 14,
+   "rank": 16,
+   "player_id": "11625",
+   "name": "Adonai Mitchell",
+   "pos": "WR",
+   "team": "NYJ",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Projects 7.0 pts next week vs DEN in your scoring.",
+   "drop": "HOU D/ST (DEF)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": "9487",
+   "stats": {
+    "weeks": [
+     {
+      "week": 11,
+      "pts": 4.0,
+      "snap": 62,
+      "targets": 3,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 12,
+      "pts": 14.5,
+      "snap": 65,
+      "targets": 4,
+      "carries": 0,
+      "rz": 0
+     }
+    ],
+    "proj": 7.0,
+    "avg": 9.2,
+    "adds_24h": 52640,
+    "opponent": "vs DEN",
+    "score": 40.6
+   }
+  },
+  {
+   "rank": 17,
    "player_id": "3271",
    "name": "Tyler Higbee",
    "pos": "TE",
@@ -754,8 +899,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "new",
-     "text": "NEW"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -783,13 +928,13 @@
     ],
     "proj": 6.3,
     "avg": 3.1,
-    "adds_24h": 38061,
+    "adds_24h": 64053,
     "opponent": "@ SF",
-    "score": 40.5
+    "score": 40.6
    }
   },
   {
-   "rank": 15,
+   "rank": 18,
    "player_id": "8210",
    "name": "Chig Okonkwo",
    "pos": "TE",
@@ -803,8 +948,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "up",
-     "text": "\u25b2 moved up"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -842,11 +987,11 @@
     "avg": 5.2,
     "adds_24h": 0,
     "opponent": "vs HOU",
-    "score": 39.1
+    "score": 39.2
    }
   },
   {
-   "rank": 16,
+   "rank": 19,
    "player_id": "4033",
    "name": "David Njoku",
    "pos": "TE",
@@ -860,8 +1005,8 @@
    "advice": "No bid needed. Add him directly.",
    "tags": [
     {
-     "kind": "new",
-     "text": "NEW"
+     "kind": "down",
+     "text": "\u25bc moved down"
     }
    ],
    "news_iso": null,
@@ -903,64 +1048,7 @@
    }
   },
   {
-   "rank": 17,
-   "player_id": "2307",
-   "name": "Marcus Mariota",
-   "pos": "QB",
-   "team": "WAS",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Starter Jayden Daniels was ruled Out (Ankle) Monday; Mariota is next on the depth chart.",
-   "drop": "HOU D/ST (DEF)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "new",
-     "text": "NEW"
-    }
-   ],
-   "news_iso": "2026-12-07T20:40:46.532000+00:00",
-   "trending_spike": false,
-   "opportunity": true,
-   "replaces": null,
-   "stats": {
-    "weeks": [
-     {
-      "week": 11,
-      "pts": 0.0,
-      "snap": 0,
-      "targets": 0,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 12,
-      "pts": -0.3,
-      "snap": 5,
-      "targets": 0,
-      "carries": 3,
-      "rz": 0
-     },
-     {
-      "week": 13,
-      "pts": 20.0,
-      "snap": 83,
-      "targets": 0,
-      "carries": 5,
-      "rz": 0
-     }
-    ],
-    "proj": 0.0,
-    "avg": 6.6,
-    "adds_24h": 39620,
-    "opponent": "vs HOU",
-    "score": 37.7
-   }
-  },
-  {
-   "rank": 18,
+   "rank": 20,
    "player_id": "8135",
    "name": "Treylon Burks",
    "pos": "WR",
@@ -1013,11 +1101,11 @@
     "avg": 5.1,
     "adds_24h": 0,
     "opponent": "vs HOU",
-    "score": 37.5
+    "score": 37.6
    }
   },
   {
-   "rank": 19,
+   "rank": null,
    "player_id": "13269",
    "name": "Fernando Mendoza",
    "pos": "QB",
@@ -1026,15 +1114,10 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 264,440 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 384,008 Sleeper leagues in the last day.",
    "drop": "HOU D/ST (DEF)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "new",
-     "text": "NEW"
-    }
-   ],
+   "tags": [],
    "news_iso": "2026-12-08T19:35:35.368000+00:00",
    "trending_spike": true,
    "opportunity": false,
@@ -1060,50 +1143,9 @@
     ],
     "proj": 18.4,
     "avg": 18.2,
-    "adds_24h": 264440,
+    "adds_24h": 384008,
     "opponent": "vs LAC",
     "score": 37.5
-   }
-  },
-  {
-   "rank": 20,
-   "player_id": "11608",
-   "name": "Isaiah Williams",
-   "pos": "WR",
-   "team": "NYJ",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Covers your Out WR Parker Washington; he also takes over for Omar Cooper Jr..",
-   "drop": "HOU D/ST (DEF)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "new",
-     "text": "NEW"
-    }
-   ],
-   "news_iso": "2026-12-08T18:00:36.334000+00:00",
-   "trending_spike": false,
-   "opportunity": true,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 0.7,
-      "snap": 41,
-      "targets": 2,
-      "carries": 1,
-      "rz": 0
-     }
-    ],
-    "proj": 0.5,
-    "avg": 0.7,
-    "adds_24h": 0,
-    "opponent": "vs DEN",
-    "score": 37.4
    }
   },
   {
@@ -1160,6 +1202,146 @@
   },
   {
    "rank": null,
+   "player_id": "6797",
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "team": "LAC",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Locked-in role: 100% of snaps and a full-time role last week, averaging 14.7 pts in your scoring.",
+   "drop": "HOU D/ST (DEF)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 11,
+      "pts": 22.4,
+      "snap": 100,
+      "targets": 0,
+      "carries": 8,
+      "rz": 3
+     },
+     {
+      "week": 13,
+      "pts": 7.0,
+      "snap": 100,
+      "targets": 0,
+      "carries": 3,
+      "rz": 0
+     }
+    ],
+    "proj": 16.6,
+    "avg": 14.7,
+    "adds_24h": 0,
+    "opponent": "@ LV",
+    "score": 33.1
+   }
+  },
+  {
+   "rank": null,
+   "player_id": "2307",
+   "name": "Marcus Mariota",
+   "pos": "QB",
+   "team": "WAS",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Starter Jayden Daniels was ruled Out (Ankle) Monday; Mariota is next on the depth chart.",
+   "drop": "HOU D/ST (DEF)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [],
+   "news_iso": "2026-12-07T20:40:46.532000+00:00",
+   "trending_spike": false,
+   "opportunity": true,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 11,
+      "pts": 0.0,
+      "snap": 0,
+      "targets": 0,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 12,
+      "pts": -0.3,
+      "snap": 5,
+      "targets": 0,
+      "carries": 3,
+      "rz": 0
+     },
+     {
+      "week": 13,
+      "pts": 20.0,
+      "snap": 83,
+      "targets": 0,
+      "carries": 5,
+      "rz": 0
+     }
+    ],
+    "proj": 0.0,
+    "avg": 6.6,
+    "adds_24h": 0,
+    "opponent": "vs HOU",
+    "score": 32.5
+   }
+  },
+  {
+   "rank": null,
+   "player_id": "1373",
+   "name": "Geno Smith",
+   "pos": "QB",
+   "team": "NYJ",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Locked-in role: 100% of snaps and a full-time role last week, averaging 16.7 pts in your scoring.",
+   "drop": "HOU D/ST (DEF)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 11,
+      "pts": 19.4,
+      "snap": 100,
+      "targets": 0,
+      "carries": 1,
+      "rz": 0
+     },
+     {
+      "week": 12,
+      "pts": 14.0,
+      "snap": 100,
+      "targets": 0,
+      "carries": 2,
+      "rz": 0
+     }
+    ],
+    "proj": 17.1,
+    "avg": 16.7,
+    "adds_24h": 0,
+    "opponent": "vs DEN",
+    "score": 29.0
+   }
+  },
+  {
+   "rank": null,
    "player_id": "CAR",
    "name": "Carolina Panthers",
    "pos": "DEF",
@@ -1207,7 +1389,7 @@
     "avg": 8.5,
     "adds_24h": 0,
     "opponent": "vs NO",
-    "score": 27.9
+    "score": 28.0
    }
   },
   {
@@ -1352,110 +1534,6 @@
   },
   {
    "rank": null,
-   "player_id": "6039",
-   "name": "Ty Johnson",
-   "pos": "RB",
-   "team": "BUF",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Averaging 4.5 pts over his last 3 games in your scoring.",
-   "drop": "HOU D/ST (DEF)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": null,
-   "stats": {
-    "weeks": [
-     {
-      "week": 11,
-      "pts": 9.2,
-      "snap": 36,
-      "targets": 8,
-      "carries": 1,
-      "rz": 3
-     },
-     {
-      "week": 12,
-      "pts": 2.2,
-      "snap": 28,
-      "targets": 2,
-      "carries": 0,
-      "rz": 1
-     },
-     {
-      "week": 13,
-      "pts": 2.2,
-      "snap": 28,
-      "targets": 2,
-      "carries": 2,
-      "rz": 1
-     }
-    ],
-    "proj": 4.1,
-    "avg": 4.5,
-    "adds_24h": 0,
-    "opponent": "@ GB",
-    "score": 23.0
-   }
-  },
-  {
-   "rank": null,
-   "player_id": "2359",
-   "name": "Ameer Abdullah",
-   "pos": "RB",
-   "team": "JAX",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Role is growing: 48% of snaps last week (up from 16%) with 12 carries and 2 targets.",
-   "drop": "HOU D/ST (DEF)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": null,
-   "stats": {
-    "weeks": [
-     {
-      "week": 11,
-      "pts": 0.0,
-      "snap": 0,
-      "targets": 0,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 12,
-      "pts": 7.5,
-      "snap": 32,
-      "targets": 2,
-      "carries": 8,
-      "rz": 3
-     },
-     {
-      "week": 13,
-      "pts": 7.9,
-      "snap": 48,
-      "targets": 2,
-      "carries": 12,
-      "rz": 1
-     }
-    ],
-    "proj": 3.2,
-    "avg": 5.1,
-    "adds_24h": 0,
-    "opponent": "vs PIT",
-    "score": 22.5
-   }
-  },
-  {
-   "rank": null,
    "player_id": "1264",
    "name": "Justin Tucker",
    "pos": "K",
@@ -1501,7 +1579,7 @@
     ],
     "proj": 8.3,
     "avg": 3.0,
-    "adds_24h": 102492,
+    "adds_24h": 128646,
     "opponent": "@ CIN",
     "score": 16.0
    }
@@ -1633,7 +1711,7 @@
     ],
     "proj": 7.1,
     "avg": 11.0,
-    "adds_24h": 54445,
+    "adds_24h": 73235,
     "opponent": "vs DEN",
     "score": 13.8
    }
@@ -1700,7 +1778,7 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Projects 7.1 pts next week vs TEN in your scoring.",
+   "reason": "Projects 7.2 pts next week vs TEN in your scoring.",
    "drop": "HOU D/ST (DEF)",
    "advice": "No bid needed. Add him directly.",
    "tags": [],
@@ -1735,7 +1813,7 @@
       "rz": 0
      }
     ],
-    "proj": 7.1,
+    "proj": 7.2,
     "avg": 7.5,
     "adds_24h": 0,
     "opponent": "vs TEN",
@@ -1783,7 +1861,7 @@
     "avg": 4.1,
     "adds_24h": 0,
     "opponent": "@ CLE",
-    "score": 13.2
+    "score": 13.3
    }
   },
   {
@@ -2047,12 +2125,12 @@
     "kickoff_et": "Sun 8:20 PM ET",
     "proj": 18.4,
     "adj": 19.0,
-    "delta": 0.7,
+    "delta": 0.6,
     "total": 49.5,
     "spread": "BUF -2.5",
     "implied": 23.5,
     "implied_rank": 10,
-    "weather": "32\u00b0F, wind 2 mph",
+    "weather": "31\u00b0F, wind 6 mph",
     "flags": [
      {
       "text": "Shootout",
@@ -2078,7 +2156,7 @@
     "spread": "BUF -2.5",
     "implied": 26.0,
     "implied_rank": 4,
-    "weather": "32\u00b0F, wind 2 mph",
+    "weather": "31\u00b0F, wind 6 mph",
     "flags": [
      {
       "text": "Shootout",
@@ -2099,12 +2177,12 @@
     "kickoff_et": "Thu 8:15 PM ET",
     "proj": 9.3,
     "adj": 9.7,
-    "delta": 0.4,
+    "delta": 0.3,
     "total": 39.5,
     "spread": "MIN -4.5",
     "implied": 22.0,
-    "implied_rank": 17,
-    "weather": "40\u00b0F, wind 4 mph",
+    "implied_rank": 16,
+    "weather": "38\u00b0F, wind 4 mph",
     "flags": [
      {
       "text": "Low total",
@@ -2124,13 +2202,13 @@
     "opp": "vs IND",
     "kickoff_et": "Sun 1:00 PM ET",
     "proj": 12.9,
-    "adj": 13.0,
-    "delta": 0.1,
+    "adj": 12.9,
+    "delta": 0.0,
     "total": 41.5,
-    "spread": "PHI -3",
-    "implied": 22.2,
-    "implied_rank": 16,
-    "weather": "53\u00b0F, wind 8 mph",
+    "spread": "PHI -2.5",
+    "implied": 22.0,
+    "implied_rank": 17,
+    "weather": "54\u00b0F, wind 9 mph",
     "flags": [],
     "injury": "",
     "locked": false,
@@ -2151,7 +2229,7 @@
     "spread": "BUF -2.5",
     "implied": 23.5,
     "implied_rank": 10,
-    "weather": "32\u00b0F, wind 2 mph",
+    "weather": "31\u00b0F, wind 6 mph",
     "flags": [
      {
       "text": "Questionable",
@@ -2181,7 +2259,7 @@
     "spread": "MIN -4.5",
     "implied": 17.5,
     "implied_rank": 26,
-    "weather": "40\u00b0F, wind 4 mph",
+    "weather": "38\u00b0F, wind 4 mph",
     "flags": [
      {
       "text": "Low total",
@@ -2228,14 +2306,14 @@
     "spread": "JAX -6.5",
     "implied": 23.0,
     "implied_rank": 13,
-    "weather": "67\u00b0F, wind 11 mph (gusts 29), 39% rain",
+    "weather": "67\u00b0F, wind 9 mph (gusts 26), 34% rain",
     "flags": [
      {
       "text": "Low total",
       "kind": "bad"
      },
      {
-      "text": "Windy (18 mph)",
+      "text": "Windy (15 mph)",
       "kind": "bad"
      }
     ],
@@ -2252,13 +2330,13 @@
     "opp": "vs IND",
     "kickoff_et": "Sun 1:00 PM ET",
     "proj": 8.2,
-    "adj": 9.0,
-    "delta": 0.8,
+    "adj": 8.9,
+    "delta": 0.7,
     "total": 41.5,
-    "spread": "PHI -3",
-    "implied": 22.2,
-    "implied_rank": 16,
-    "weather": "53\u00b0F, wind 8 mph",
+    "spread": "PHI -2.5",
+    "implied": 22.0,
+    "implied_rank": 17,
+    "weather": "54\u00b0F, wind 9 mph",
     "flags": [],
     "injury": "",
     "locked": false,
@@ -2281,8 +2359,17 @@
     "spread": "KC -2.5",
     "implied": 25.0,
     "implied_rank": 6,
-    "weather": "54\u00b0F, wind 8 mph, 74% rain",
-    "flags": [],
+    "weather": "47\u00b0F, wind 6 mph (gusts 30), 67% rain",
+    "flags": [
+     {
+      "text": "Windy (18 mph)",
+      "kind": ""
+     },
+     {
+      "text": "Rain",
+      "kind": ""
+     }
+    ],
     "injury": "",
     "locked": false,
     "bye": false
@@ -2295,13 +2382,13 @@
     "opp": "@ WAS",
     "kickoff_et": "Sun 1:00 PM ET",
     "proj": 6.9,
-    "adj": 7.1,
-    "delta": 0.2,
+    "adj": 7.2,
+    "delta": 0.3,
     "total": 44.5,
-    "spread": "HOU -2.5",
-    "implied": 23.5,
-    "implied_rank": 9,
-    "weather": "52\u00b0F, wind 9 mph",
+    "spread": "HOU -3",
+    "implied": 23.8,
+    "implied_rank": 7,
+    "weather": "53\u00b0F, wind 10 mph",
     "flags": [],
     "injury": "",
     "locked": false,
@@ -2314,21 +2401,21 @@
     "team": "MIA",
     "opp": "vs CHI",
     "kickoff_et": "Sun 1:00 PM ET",
-    "proj": 8.0,
-    "adj": 6.8,
+    "proj": 8.2,
+    "adj": 6.9,
     "delta": -1.3,
     "total": 43.5,
     "spread": "CHI -16.5",
     "implied": 13.5,
     "implied_rank": 30,
-    "weather": "78\u00b0F, wind 17 mph, 34% rain",
+    "weather": "79\u00b0F, wind 16 mph",
     "flags": [
      {
       "text": "Big underdog",
       "kind": ""
      },
      {
-      "text": "Windy (17 mph)",
+      "text": "Windy (16 mph)",
       "kind": "bad"
      }
     ],
@@ -2343,14 +2430,14 @@
     "team": "MIA",
     "opp": "vs CHI",
     "kickoff_et": "Sun 1:00 PM ET",
-    "proj": 7.7,
-    "adj": 6.2,
+    "proj": 7.8,
+    "adj": 6.3,
     "delta": -1.5,
     "total": 43.5,
     "spread": "CHI -16.5",
     "implied": 13.5,
     "implied_rank": 30,
-    "weather": "78\u00b0F, wind 17 mph, 34% rain",
+    "weather": "79\u00b0F, wind 16 mph",
     "flags": [
      {
       "text": "Questionable",
@@ -2361,7 +2448,7 @@
       "kind": "bad"
      },
      {
-      "text": "Windy (17 mph)",
+      "text": "Windy (16 mph)",
       "kind": ""
      }
     ],
@@ -2408,7 +2495,7 @@
     "spread": "JAX -6.5",
     "implied": 23.0,
     "implied_rank": 13,
-    "weather": "67\u00b0F, wind 11 mph (gusts 29), 39% rain",
+    "weather": "67\u00b0F, wind 9 mph (gusts 26), 34% rain",
     "flags": [
      {
       "text": "Out",
@@ -2450,7 +2537,7 @@
     "spread": "BUF -2.5",
     "away_implied": 26.0,
     "home_implied": 23.5,
-    "weather": "32\u00b0F, wind 2 mph",
+    "weather": "31\u00b0F, wind 6 mph",
     "weather_flags": [],
     "mine": [
      "James Cook III",
@@ -2466,8 +2553,11 @@
     "spread": "KC -2.5",
     "away_implied": 25.0,
     "home_implied": 22.5,
-    "weather": "54\u00b0F, wind 8 mph, 74% rain",
-    "weather_flags": [],
+    "weather": "47\u00b0F, wind 6 mph (gusts 30), 67% rain",
+    "weather_flags": [
+     "rain",
+     "wind"
+    ],
     "mine": [
      "Emmett Johnson"
     ]
@@ -2480,7 +2570,7 @@
     "spread": "SF -5.5",
     "away_implied": 20.5,
     "home_implied": 26.0,
-    "weather": "57\u00b0F, wind 5 mph",
+    "weather": "58\u00b0F, wind 3 mph",
     "weather_flags": [],
     "mine": []
    },
@@ -2492,7 +2582,7 @@
     "spread": "CAR -5.5",
     "away_implied": 20.0,
     "home_implied": 25.5,
-    "weather": "55\u00b0F, wind 7 mph, 31% rain",
+    "weather": "55\u00b0F, wind 6 mph",
     "weather_flags": [],
     "mine": []
    },
@@ -2501,10 +2591,10 @@
     "home": "WAS",
     "kickoff_et": "Sun 1:00 PM ET",
     "total": 44.5,
-    "spread": "HOU -2.5",
-    "away_implied": 23.5,
-    "home_implied": 21.0,
-    "weather": "52\u00b0F, wind 9 mph",
+    "spread": "HOU -3",
+    "away_implied": 23.8,
+    "home_implied": 20.8,
+    "weather": "53\u00b0F, wind 10 mph",
     "weather_flags": [],
     "mine": [
      "HOU D/ST"
@@ -2518,7 +2608,7 @@
     "spread": "BAL -2.5",
     "away_implied": 20.5,
     "home_implied": 23.0,
-    "weather": "53\u00b0F, wind 9 mph",
+    "weather": "54\u00b0F, wind 10 mph",
     "weather_flags": [],
     "mine": []
    },
@@ -2530,7 +2620,7 @@
     "spread": "CHI -16.5",
     "away_implied": 30.0,
     "home_implied": 13.5,
-    "weather": "78\u00b0F, wind 17 mph, 34% rain",
+    "weather": "79\u00b0F, wind 16 mph",
     "weather_flags": [
      "wind"
     ],
@@ -2570,10 +2660,10 @@
     "home": "PHI",
     "kickoff_et": "Sun 1:00 PM ET",
     "total": 41.5,
-    "spread": "PHI -3",
-    "away_implied": 19.2,
-    "home_implied": 22.2,
-    "weather": "53\u00b0F, wind 8 mph",
+    "spread": "PHI -2.5",
+    "away_implied": 19.5,
+    "home_implied": 22.0,
+    "weather": "54\u00b0F, wind 9 mph",
     "weather_flags": [],
     "mine": [
      "DeVonta Smith",
@@ -2588,7 +2678,7 @@
     "spread": "SEA -7",
     "away_implied": 16.8,
     "home_implied": 23.8,
-    "weather": "44\u00b0F, wind 2 mph, 32% rain",
+    "weather": "46\u00b0F, wind 0 mph, 35% rain",
     "weather_flags": [],
     "mine": []
    },
@@ -2600,7 +2690,7 @@
     "spread": "JAX -6.5",
     "away_implied": 16.5,
     "home_implied": 23.0,
-    "weather": "67\u00b0F, wind 11 mph (gusts 29), 39% rain",
+    "weather": "67\u00b0F, wind 9 mph (gusts 26), 34% rain",
     "weather_flags": [
      "wind"
     ],
@@ -2617,7 +2707,7 @@
     "spread": "MIN -4.5",
     "away_implied": 22.0,
     "home_implied": 17.5,
-    "weather": "40\u00b0F, wind 4 mph",
+    "weather": "38\u00b0F, wind 4 mph",
     "weather_flags": [],
     "mine": [
      "Jordan Mason",
@@ -2628,11 +2718,11 @@
     "away": "ATL",
     "home": "CLE",
     "kickoff_et": "Sun 1:00 PM ET",
-    "total": 35.5,
-    "spread": "CLE -4.5",
-    "away_implied": 15.5,
+    "total": 36.5,
+    "spread": "CLE -3.5",
+    "away_implied": 16.5,
     "home_implied": 20.0,
-    "weather": "50\u00b0F, wind 12 mph (gusts 26), 71% rain",
+    "weather": "49\u00b0F, wind 15 mph (gusts 32), 50% rain",
     "weather_flags": [
      "wind"
     ],
@@ -2640,7 +2730,7 @@
    }
   ],
   "avg_implied": 21.9,
-  "lines_source": "DraftKings",
+  "lines_source": "Draft Kings",
   "has_weather": true
  },
  "trends": {
@@ -3836,28 +3926,28 @@
    "DEF"
   ],
   "slot_elig": {
+   "DEF": [
+    "DEF"
+   ],
+   "K": [
+    "K"
+   ],
    "QB": [
     "QB"
    ],
    "TE": [
     "TE"
    ],
-   "K": [
-    "K"
-   ],
    "WR": [
     "WR"
-   ],
-   "RB": [
-    "RB"
-   ],
-   "DEF": [
-    "DEF"
    ],
    "FLEX": [
     "RB",
     "TE",
     "WR"
+   ],
+   "RB": [
+    "RB"
    ]
   },
   "bench_n": 4,
@@ -3876,7 +3966,7 @@
       "pos": "RB",
       "team": "ATL",
       "inj": "",
-      "value": 9447
+      "value": 9336
      },
      {
       "id": "8151",
@@ -3884,7 +3974,7 @@
       "pos": "RB",
       "team": "KC",
       "inj": "",
-      "value": 8624
+      "value": 8730
      },
      {
       "id": "11632",
@@ -3892,7 +3982,7 @@
       "pos": "WR",
       "team": "NYG",
       "inj": "",
-      "value": 7165
+      "value": 7481
      },
      {
       "id": "13345",
@@ -3900,7 +3990,7 @@
       "pos": "RB",
       "team": "DEN",
       "inj": "",
-      "value": 6522
+      "value": 6606
      },
      {
       "id": "4217",
@@ -3908,7 +3998,7 @@
       "pos": "TE",
       "team": "SF",
       "inj": "",
-      "value": 4310
+      "value": 4256
      },
      {
       "id": "13279",
@@ -3916,7 +4006,7 @@
       "pos": "WR",
       "team": "TEN",
       "inj": "",
-      "value": 3988
+      "value": 4036
      },
      {
       "id": "4983",
@@ -3924,7 +4014,7 @@
       "pos": "WR",
       "team": "BUF",
       "inj": "",
-      "value": 3475
+      "value": 3443
      },
      {
       "id": "8155",
@@ -3932,7 +4022,7 @@
       "pos": "RB",
       "team": "NYJ",
       "inj": "",
-      "value": 3212
+      "value": 3250
      },
      {
       "id": "4046",
@@ -3940,7 +4030,7 @@
       "pos": "QB",
       "team": "KC",
       "inj": "",
-      "value": 2862
+      "value": 2830
      },
      {
       "id": "5850",
@@ -3948,7 +4038,7 @@
       "pos": "RB",
       "team": "GB",
       "inj": "",
-      "value": 2636
+      "value": 2682
      },
      {
       "id": "7526",
@@ -3956,7 +4046,7 @@
       "pos": "WR",
       "team": "DEN",
       "inj": "",
-      "value": 1924
+      "value": 1874
      },
      {
       "id": "12522",
@@ -3964,7 +4054,7 @@
       "pos": "QB",
       "team": "TEN",
       "inj": "",
-      "value": 878
+      "value": 938
      },
      {
       "id": "GB",
@@ -4034,7 +4124,7 @@
       "pos": "TE",
       "team": "NYG",
       "inj": "",
-      "value": 2609
+      "value": 2784
      },
      {
       "id": "8134",
@@ -4042,7 +4132,7 @@
       "pos": "WR",
       "team": "BUF",
       "inj": "",
-      "value": 1043
+      "value": 1051
      },
      {
       "id": "9756",
@@ -4050,7 +4140,7 @@
       "pos": "WR",
       "team": "MIN",
       "inj": "Questionable",
-      "value": 985
+      "value": 1004
      },
      {
       "id": "4147",
@@ -4058,7 +4148,7 @@
       "pos": "RB",
       "team": "CIN",
       "inj": "",
-      "value": 583
+      "value": 572
      },
      {
       "id": "12474",
@@ -4066,7 +4156,7 @@
       "pos": "RB",
       "team": "HOU",
       "inj": "",
-      "value": 481
+      "value": 500
      },
      {
       "id": "5995",
@@ -4074,7 +4164,7 @@
       "pos": "RB",
       "team": "BAL",
       "inj": "",
-      "value": 399
+      "value": 374
      },
      {
       "id": "11557",
@@ -4082,7 +4172,7 @@
       "pos": "QB",
       "team": "PHI",
       "inj": "",
-      "value": 306
+      "value": 318
      },
      {
       "id": "12499",
@@ -4144,7 +4234,7 @@
       "pos": "TE",
       "team": "ARI",
       "inj": "",
-      "value": 5630
+      "value": 5472
      },
      {
       "id": "12519",
@@ -4168,7 +4258,7 @@
       "pos": "RB",
       "team": "LAR",
       "inj": "Questionable",
-      "value": 3531
+      "value": 3447
      },
      {
       "id": "2133",
@@ -4176,7 +4266,7 @@
       "pos": "WR",
       "team": "LAR",
       "inj": "IR",
-      "value": 2692
+      "value": 2586
      },
      {
       "id": "3163",
@@ -4184,7 +4274,7 @@
       "pos": "QB",
       "team": "DET",
       "inj": "",
-      "value": 2092
+      "value": 2134
      },
      {
       "id": "9228",
@@ -4200,7 +4290,7 @@
       "pos": "RB",
       "team": "CLE",
       "inj": "",
-      "value": 332
+      "value": 316
      },
      {
       "id": "2505",
@@ -4208,7 +4298,7 @@
       "pos": "TE",
       "team": "CAR",
       "inj": "",
-      "value": 276
+      "value": 280
      },
      {
       "id": "TB",
@@ -4232,7 +4322,7 @@
       "pos": "RB",
       "team": "SEA",
       "inj": "",
-      "value": 158
+      "value": 185
      },
      {
       "id": "11729",
@@ -4286,7 +4376,7 @@
       "pos": "TE",
       "team": "MIN",
       "inj": "",
-      "value": 1448
+      "value": 1405
      },
      {
       "id": "5872",
@@ -4294,7 +4384,7 @@
       "pos": "WR",
       "team": "SF",
       "inj": "Out",
-      "value": 1380
+      "value": 1340
      },
      {
       "id": "12533",
@@ -4302,7 +4392,7 @@
       "pos": "RB",
       "team": "WAS",
       "inj": "",
-      "value": 918
+      "value": 934
      },
      {
       "id": "1479",
@@ -4310,15 +4400,7 @@
       "pos": "WR",
       "team": "SF",
       "inj": "Questionable",
-      "value": 884
-     },
-     {
-      "id": "11783",
-      "name": "Ryan Flournoy",
-      "pos": "WR",
-      "team": "DAL",
-      "inj": "",
-      "value": 763
+      "value": 899
      },
      {
       "id": "8132",
@@ -4326,7 +4408,15 @@
       "pos": "RB",
       "team": "ARI",
       "inj": "",
-      "value": 734
+      "value": 810
+     },
+     {
+      "id": "11783",
+      "name": "Ryan Flournoy",
+      "pos": "WR",
+      "team": "DAL",
+      "inj": "",
+      "value": 759
      },
      {
       "id": "11576",
@@ -4342,7 +4432,7 @@
       "pos": "QB",
       "team": "SEA",
       "inj": "",
-      "value": 578
+      "value": 604
      },
      {
       "id": "7600",
@@ -4350,15 +4440,7 @@
       "pos": "TE",
       "team": "PIT",
       "inj": "",
-      "value": 356
-     },
-     {
-      "id": "5045",
-      "name": "Courtland Sutton",
-      "pos": "WR",
-      "team": "DEN",
-      "inj": "",
-      "value": 220
+      "value": 360
      },
      {
       "id": "7567",
@@ -4367,6 +4449,14 @@
       "team": "TB",
       "inj": "IR",
       "value": 210
+     },
+     {
+      "id": "5045",
+      "name": "Courtland Sutton",
+      "pos": "WR",
+      "team": "DEN",
+      "inj": "",
+      "value": 208
      },
      {
       "id": "MIN",
@@ -4396,7 +4486,7 @@
       "pos": "RB",
       "team": "SF",
       "inj": "",
-      "value": 9584
+      "value": 9694
      },
      {
       "id": "8228",
@@ -4404,7 +4494,7 @@
       "pos": "RB",
       "team": "PIT",
       "inj": "",
-      "value": 3909
+      "value": 3769
      },
      {
       "id": "8183",
@@ -4420,7 +4510,7 @@
       "pos": "WR",
       "team": "KC",
       "inj": "",
-      "value": 2666
+      "value": 2642
      },
      {
       "id": "11620",
@@ -4436,7 +4526,7 @@
       "pos": "WR",
       "team": "WAS",
       "inj": "",
-      "value": 2496
+      "value": 2446
      },
      {
       "id": "9753",
@@ -4444,7 +4534,7 @@
       "pos": "RB",
       "team": "SEA",
       "inj": "",
-      "value": 2279
+      "value": 2352
      },
      {
       "id": "11635",
@@ -4452,7 +4542,7 @@
       "pos": "WR",
       "team": "LAC",
       "inj": "",
-      "value": 1878
+      "value": 1914
      },
      {
       "id": "7543",
@@ -4460,7 +4550,7 @@
       "pos": "RB",
       "team": "NO",
       "inj": "",
-      "value": 1554
+      "value": 1526
      },
      {
       "id": "1166",
@@ -4468,7 +4558,7 @@
       "pos": "QB",
       "team": "MIN",
       "inj": "",
-      "value": 1153
+      "value": 1116
      },
      {
       "id": "13274",
@@ -4484,7 +4574,7 @@
       "pos": "TE",
       "team": "JAX",
       "inj": "Out",
-      "value": 614
+      "value": 600
      },
      {
       "id": "4993",
@@ -4522,7 +4612,7 @@
       "pos": "RB",
       "team": "CAR",
       "inj": "",
-      "value": 8110
+      "value": 8209
      },
      {
       "id": "6790",
@@ -4530,7 +4620,7 @@
       "pos": "RB",
       "team": "CHI",
       "inj": "",
-      "value": 6207
+      "value": 6138
      },
      {
       "id": "9997",
@@ -4538,7 +4628,7 @@
       "pos": "WR",
       "team": "BAL",
       "inj": "",
-      "value": 5868
+      "value": 5797
      },
      {
       "id": "6770",
@@ -4554,7 +4644,7 @@
       "pos": "WR",
       "team": "DET",
       "inj": "Questionable",
-      "value": 3424
+      "value": 3312
      },
      {
       "id": "5947",
@@ -4562,7 +4652,7 @@
       "pos": "WR",
       "team": "JAX",
       "inj": "",
-      "value": 1696
+      "value": 1721
      },
      {
       "id": "13294",
@@ -4570,7 +4660,7 @@
       "pos": "WR",
       "team": "PHI",
       "inj": "",
-      "value": 1168
+      "value": 1158
      },
      {
       "id": "12517",
@@ -4578,15 +4668,7 @@
       "pos": "TE",
       "team": "CHI",
       "inj": "Out",
-      "value": 1143
-     },
-     {
-      "id": "7553",
-      "name": "Kyle Pitts Sr.",
-      "pos": "TE",
-      "team": "ATL",
-      "inj": "",
-      "value": 726
+      "value": 1106
      },
      {
       "id": "421",
@@ -4594,7 +4676,15 @@
       "pos": "QB",
       "team": "LAR",
       "inj": "Questionable",
-      "value": 703
+      "value": 722
+     },
+     {
+      "id": "7553",
+      "name": "Kyle Pitts Sr.",
+      "pos": "TE",
+      "team": "ATL",
+      "inj": "",
+      "value": 716
      },
      {
       "id": "5859",
@@ -4610,7 +4700,7 @@
       "pos": "WR",
       "team": "NO",
       "inj": "",
-      "value": 477
+      "value": 450
      },
      {
       "id": "DEN",
@@ -4656,7 +4746,7 @@
       "pos": "WR",
       "team": "NO",
       "inj": "",
-      "value": 5830
+      "value": 5770
      },
      {
       "id": "11560",
@@ -4664,7 +4754,7 @@
       "pos": "QB",
       "team": "CHI",
       "inj": "Questionable",
-      "value": 3110
+      "value": 3081
      },
      {
       "id": "4866",
@@ -4672,7 +4762,7 @@
       "pos": "RB",
       "team": "PHI",
       "inj": "",
-      "value": 2518
+      "value": 2602
      },
      {
       "id": "13281",
@@ -4680,7 +4770,7 @@
       "pos": "WR",
       "team": "NO",
       "inj": "",
-      "value": 1845
+      "value": 1816
      },
      {
       "id": "12514",
@@ -4696,7 +4786,7 @@
       "pos": "TE",
       "team": "CLE",
       "inj": "",
-      "value": 1578
+      "value": 1600
      },
      {
       "id": "13287",
@@ -4720,7 +4810,7 @@
       "pos": "RB",
       "team": "JAX",
       "inj": "",
-      "value": 800
+      "value": 817
      },
      {
       "id": "11565",
@@ -4728,7 +4818,7 @@
       "pos": "QB",
       "team": "NYG",
       "inj": "",
-      "value": 520
+      "value": 530
      },
      {
       "id": "5012",
@@ -4736,7 +4826,7 @@
       "pos": "TE",
       "team": "BAL",
       "inj": "",
-      "value": 271
+      "value": 358
      },
      {
       "id": "4035",
@@ -4744,7 +4834,7 @@
       "pos": "RB",
       "team": "NO",
       "inj": "",
-      "value": 202
+      "value": 187
      },
      {
       "id": "6806",
@@ -4752,7 +4842,7 @@
       "pos": "RB",
       "team": "JAX",
       "inj": "",
-      "value": 140
+      "value": 155
      },
      {
       "id": "JAX",
@@ -4790,7 +4880,7 @@
       "pos": "RB",
       "team": "BAL",
       "inj": "",
-      "value": 4374
+      "value": 4432
      },
      {
       "id": "11586",
@@ -4814,7 +4904,7 @@
       "pos": "RB",
       "team": "NE",
       "inj": "",
-      "value": 2605
+      "value": 2640
      },
      {
       "id": "12481",
@@ -4830,7 +4920,7 @@
       "pos": "WR",
       "team": "PIT",
       "inj": "",
-      "value": 1436
+      "value": 1448
      },
      {
       "id": "11624",
@@ -4838,7 +4928,7 @@
       "pos": "WR",
       "team": "KC",
       "inj": "",
-      "value": 354
+      "value": 348
      },
      {
       "id": "9482",
@@ -4846,7 +4936,7 @@
       "pos": "TE",
       "team": "LV",
       "inj": "",
-      "value": 324
+      "value": 316
      },
      {
       "id": "8121",
@@ -4870,7 +4960,7 @@
       "pos": "RB",
       "team": "CAR",
       "inj": "",
-      "value": 115
+      "value": 118
      },
      {
       "id": "12530",
@@ -4916,7 +5006,7 @@
       "pos": "QB",
       "team": "BUF",
       "inj": "",
-      "value": 6594
+      "value": 6443
      },
      {
       "id": "8112",
@@ -4924,7 +5014,7 @@
       "pos": "WR",
       "team": "ATL",
       "inj": "Questionable",
-      "value": 6062
+      "value": 6136
      },
      {
       "id": "12490",
@@ -4932,7 +5022,7 @@
       "pos": "RB",
       "team": "JAX",
       "inj": "Out",
-      "value": 4364
+      "value": 4310
      },
      {
       "id": "9500",
@@ -4948,7 +5038,7 @@
       "pos": "WR",
       "team": "CLE",
       "inj": "",
-      "value": 1868
+      "value": 1840
      },
      {
       "id": "10859",
@@ -4956,7 +5046,7 @@
       "pos": "TE",
       "team": "DET",
       "inj": "",
-      "value": 1510
+      "value": 1532
      },
      {
       "id": "12534",
@@ -4964,7 +5054,7 @@
       "pos": "RB",
       "team": "CHI",
       "inj": "",
-      "value": 1188
+      "value": 1142
      },
      {
       "id": "4199",
@@ -4980,15 +5070,7 @@
       "pos": "TE",
       "team": "BUF",
       "inj": "",
-      "value": 832
-     },
-     {
-      "id": "6130",
-      "name": "Devin Singletary",
-      "pos": "RB",
-      "team": "NYG",
-      "inj": "",
-      "value": 249
+      "value": 854
      },
      {
       "id": "11637",
@@ -4996,7 +5078,7 @@
       "pos": "WR",
       "team": "BUF",
       "inj": "Out",
-      "value": 183
+      "value": 182
      },
      {
       "id": "LV",
@@ -5021,6 +5103,14 @@
       "team": "CIN",
       "inj": "",
       "value": 71
+     },
+     {
+      "id": "4018",
+      "name": "Joe Mixon",
+      "pos": "RB",
+      "team": "FA",
+      "inj": "",
+      "value": 0
      }
     ]
    },
@@ -5049,16 +5139,16 @@
       "name": "CeeDee Lamb",
       "pos": "WR",
       "team": "DAL",
-      "inj": "",
-      "value": 8972
+      "inj": "Questionable",
+      "value": 8866
      },
      {
       "id": "7588",
       "name": "Javonte Williams",
       "pos": "RB",
       "team": "DAL",
-      "inj": "",
-      "value": 7076
+      "inj": "Questionable",
+      "value": 6910
      },
      {
       "id": "6801",
@@ -5066,7 +5156,7 @@
       "pos": "WR",
       "team": "CIN",
       "inj": "Out",
-      "value": 6034
+      "value": 6174
      },
      {
       "id": "9224",
@@ -5074,7 +5164,7 @@
       "pos": "RB",
       "team": "CIN",
       "inj": "",
-      "value": 3571
+      "value": 3606
      },
      {
       "id": "12507",
@@ -5082,7 +5172,7 @@
       "pos": "RB",
       "team": "LAC",
       "inj": "",
-      "value": 2822
+      "value": 2860
      },
      {
       "id": "7523",
@@ -5090,7 +5180,7 @@
       "pos": "QB",
       "team": "JAX",
       "inj": "",
-      "value": 2784
+      "value": 2814
      },
      {
       "id": "9758",
@@ -5098,7 +5188,7 @@
       "pos": "QB",
       "team": "HOU",
       "inj": "",
-      "value": 1874
+      "value": 1822
      },
      {
       "id": "1466",
@@ -5106,7 +5196,7 @@
       "pos": "TE",
       "team": "KC",
       "inj": "",
-      "value": 1738
+      "value": 1766
      },
      {
       "id": "12489",
@@ -5122,7 +5212,7 @@
       "pos": "WR",
       "team": "WAS",
       "inj": "",
-      "value": 295
+      "value": 280
      },
      {
       "id": "11631",
@@ -5130,7 +5220,7 @@
       "pos": "WR",
       "team": "JAX",
       "inj": "",
-      "value": 132
+      "value": 152
      },
      {
       "id": "3451",
@@ -5168,7 +5258,7 @@
       "pos": "RB",
       "team": "BUF",
       "inj": "",
-      "value": 8895
+      "value": 8796
      },
      {
       "id": "12501",
@@ -5176,15 +5266,7 @@
       "pos": "WR",
       "team": "GB",
       "inj": "Questionable",
-      "value": 6416
-     },
-     {
-      "id": "7525",
-      "name": "DeVonta Smith",
-      "pos": "WR",
-      "team": "PHI",
-      "inj": "",
-      "value": 4546
+      "value": 6480
      },
      {
       "id": "9487",
@@ -5192,7 +5274,15 @@
       "pos": "WR",
       "team": "JAX",
       "inj": "Out",
-      "value": 4372
+      "value": 4537
+     },
+     {
+      "id": "7525",
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "team": "PHI",
+      "inj": "",
+      "value": 4374
      },
      {
       "id": "8146",
@@ -5200,7 +5290,7 @@
       "pos": "WR",
       "team": "NYJ",
       "inj": "",
-      "value": 4294
+      "value": 4164
      },
      {
       "id": "3294",
@@ -5208,7 +5298,15 @@
       "pos": "QB",
       "team": "DAL",
       "inj": "",
-      "value": 2714
+      "value": 2777
+     },
+     {
+      "id": "6804",
+      "name": "Jordan Love",
+      "pos": "QB",
+      "team": "GB",
+      "inj": "",
+      "value": 2190
      },
      {
       "id": "12495",
@@ -5219,20 +5317,12 @@
       "value": 2107
      },
      {
-      "id": "6804",
-      "name": "Jordan Love",
-      "pos": "QB",
-      "team": "GB",
-      "inj": "",
-      "value": 2090
-     },
-     {
       "id": "13337",
       "name": "Emmett Johnson",
       "pos": "RB",
       "team": "KC",
       "inj": "",
-      "value": 1380
+      "value": 1335
      },
      {
       "id": "13296",
@@ -5240,7 +5330,7 @@
       "pos": "WR",
       "team": "MIA",
       "inj": "",
-      "value": 1212
+      "value": 1220
      },
      {
       "id": "8408",
@@ -5248,7 +5338,7 @@
       "pos": "RB",
       "team": "MIN",
       "inj": "",
-      "value": 738
+      "value": 806
      },
      {
       "id": "3214",
@@ -5256,7 +5346,7 @@
       "pos": "TE",
       "team": "NE",
       "inj": "",
-      "value": 371
+      "value": 420
      },
      {
       "id": "HOU",
@@ -5302,7 +5392,7 @@
       "pos": "WR",
       "team": "DAL",
       "inj": "",
-      "value": 5636
+      "value": 5574
      },
      {
       "id": "5967",
@@ -5310,7 +5400,7 @@
       "pos": "RB",
       "team": "TEN",
       "inj": "",
-      "value": 4190
+      "value": 4310
      },
      {
       "id": "11646",
@@ -5318,7 +5408,7 @@
       "pos": "WR",
       "team": "CAR",
       "inj": "",
-      "value": 1604
+      "value": 1618
      },
      {
       "id": "12512",
@@ -5326,7 +5416,7 @@
       "pos": "RB",
       "team": "CLE",
       "inj": "Questionable",
-      "value": 1560
+      "value": 1586
      },
      {
       "id": "5892",
@@ -5342,7 +5432,7 @@
       "pos": "QB",
       "team": "DEN",
       "inj": "",
-      "value": 550
+      "value": 556
      },
      {
       "id": "5022",
@@ -5350,7 +5440,7 @@
       "pos": "TE",
       "team": "PHI",
       "inj": "Out",
-      "value": 374
+      "value": 370
      },
      {
       "id": "12524",
@@ -5358,7 +5448,7 @@
       "pos": "QB",
       "team": "CLE",
       "inj": "",
-      "value": 196
+      "value": 204
      },
      {
       "id": "5001",
@@ -5424,7 +5514,7 @@
        "Denzel Boston",
        "T.J. Hockenson"
       ],
-      "value": 3343
+      "value": 3281
      },
      {
       "team": "DOH",
@@ -5433,7 +5523,7 @@
        "Rico Dowdle",
        "Kyle Pitts Sr."
       ],
-      "value": 7070
+      "value": 7176
      }
     ],
     "summary": "DOH is ahead by today's values"
@@ -5443,18 +5533,7 @@
  "site_url": "https://AgbajeF.github.io/FFRec/",
  "job": "free_agent",
  "change_reasons": [
-  "Role opened up: Nate Boerkircher (TE, JAX).",
-  "Role opened up: Zach Ertz (TE, PHI).",
-  "Role opened up: Josh Cameron (WR, JAX).",
-  "Role opened up: Marcus Mariota (QB, WAS).",
-  "Role opened up: Isaiah Williams (WR, NYJ).",
-  "Trending spike: Eli Raridon is being added everywhere.",
-  "Trending spike: Fernando Mendoza is being added everywhere.",
-  "Pat Bryant moved from #4 to #1.",
-  "Nate Boerkircher entered the top 5 (#2).",
-  "Zach Ertz entered the top 5 (#3).",
-  "Josh Cameron entered the top 5 (#4).",
-  "Konata Mumpfield entered the top 5 (#5).",
-  "Your lineup: start Jordan Mason, Garrett Wilson, bench Ollie Gordon II, Parker Washington."
+  "Role opened up: Devin Singletary (RB, NYG).",
+  "Devin Singletary entered the top 5 (#2)."
  ]
 }
