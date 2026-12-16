@@ -3,7 +3,7 @@ import json
 import os
 from datetime import datetime, timedelta, timezone
 
-from . import nflverse, schedule, sleeper_api, startsit, trades, usage
+from . import nflverse, schedule, sentiment, sleeper_api, startsit, trades, usage
 from . import unofficial_sources as uo
 from .changes import material_changes
 from .recommend import player_name, recommend, short_name
@@ -262,6 +262,17 @@ def build(config, now, job, manual=False, force_publish=False):
         "spike_min": config["tuning"]["trending_spike_min_adds"],
     }
     result = recommend(ctx)
+
+    # ---- community sentiment (optional: display only, never changes the ranking) ----
+    try:
+        moods, s_notices = sentiment.gather(result["picks"], players, now, log)
+        for pk in result["picks"]:
+            if pk["player_id"] in moods:
+                pk["sentiment"] = moods[pk["player_id"]]
+        for n in s_notices:
+            log(n)
+    except Exception as e:
+        log(f"sentiment unavailable: {e!r}")
 
     # ---- trades (optional: the waiver list never depends on it) -----------
     try:
