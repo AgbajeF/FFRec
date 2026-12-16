@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T13:33:12.496803+00:00",
- "generated_et": "Wed 8:33 AM ET",
+ "generated_at": "2026-12-16T22:09:30.042997+00:00",
+ "generated_et": "Wed 5:09 PM ET",
  "mode": "free_agent",
  "list_type": "free_agent",
  "badge": {
@@ -46,12 +46,7 @@
    "iso": "2026-12-22T01:15:00+00:00"
   }
  ],
- "alert": {
-  "text": "Your WR Parker Washington is OUT. Best replacement: Ted Hurst III.",
-  "player_ids": [
-   "9487"
-  ]
- },
+ "alert": null,
  "notices": [],
  "picks": [
   {
@@ -64,7 +59,7 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 712,824 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 637,476 Sleeper leagues in the last day.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
    "tags": [],
@@ -99,11 +94,11 @@
       "rz": 2
      }
     ],
-    "proj": 6.2,
+    "proj": 6.9,
     "avg": 11.1,
-    "adds_24h": 712824,
+    "adds_24h": 637476,
     "opponent": "vs NO",
-    "score": 63.8
+    "score": 70.3
    }
   },
   {
@@ -112,11 +107,11 @@
    "name": "Kyle Pitts Sr.",
    "pos": "TE",
    "team": "ATL",
-   "injury": null,
+   "injury": "Questionable",
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Streaming option: projects 7.2 pts @ WAS, 2.1 more than your current TE.",
+   "reason": "Locked-in role: 78% of snaps and 18% target share last week, averaging 4.7 pts in your scoring.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
    "tags": [],
@@ -151,339 +146,15 @@
       "rz": 1
      }
     ],
-    "proj": 7.2,
+    "proj": 7.1,
     "avg": 4.7,
-    "adds_24h": 53718,
+    "adds_24h": 49546,
     "opponent": "@ WAS",
-    "score": 57.3
+    "score": 48.0
    }
   },
   {
    "rank": 3,
-   "player_id": "13317",
-   "name": "Ted Hurst III",
-   "pos": "WR",
-   "team": "TB",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Trending: likely news. Added in 799,770 Sleeper leagues in the last day.",
-   "drop": "Ollie Gordon II (RB)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": "2026-12-14T15:25:47.404000+00:00",
-   "trending_spike": true,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 6.1,
-      "snap": 66,
-      "targets": 6,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 13,
-      "pts": 4.7,
-      "snap": 57,
-      "targets": 3,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 22.5,
-      "snap": 92,
-      "targets": 9,
-      "carries": 0,
-      "rz": 3
-     }
-    ],
-    "proj": 6.9,
-    "avg": 11.1,
-    "adds_24h": 799770,
-    "opponent": "vs NO",
-    "score": 56.6
-   }
-  },
-  {
-   "rank": 4,
-   "player_id": "11762",
-   "name": "Anthony Gould",
-   "pos": "WR",
-   "team": "IND",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Locked-in role: 56% of snaps and 17% target share last week, averaging 8.5 pts in your scoring.",
-   "drop": "Ollie Gordon II (RB)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 7.1,
-      "snap": 66,
-      "targets": 2,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 9.9,
-      "snap": 56,
-      "targets": 5,
-      "carries": 0,
-      "rz": 2
-     }
-    ],
-    "proj": 6.0,
-    "avg": 8.5,
-    "adds_24h": 62594,
-    "opponent": "@ TEN",
-    "score": 55.0
-   }
-  },
-  {
-   "rank": 5,
-   "player_id": "10218",
-   "name": "Xavier Hutchinson",
-   "pos": "WR",
-   "team": "HOU",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Trending: likely news. Added in 194,229 Sleeper leagues in the last day.",
-   "drop": "Ollie Gordon II (RB)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": "2026-12-14T16:45:47.817000+00:00",
-   "trending_spike": true,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 1.6,
-      "snap": 79,
-      "targets": 3,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 13,
-      "pts": 10.8,
-      "snap": 80,
-      "targets": 7,
-      "carries": 0,
-      "rz": 1
-     },
-     {
-      "week": 14,
-      "pts": 13.7,
-      "snap": 62,
-      "targets": 10,
-      "carries": 0,
-      "rz": 1
-     }
-    ],
-    "proj": 5.1,
-    "avg": 8.7,
-    "adds_24h": 194229,
-    "opponent": "vs JAX",
-    "score": 50.8
-   }
-  },
-  {
-   "rank": 6,
-   "player_id": "11625",
-   "name": "Adonai Mitchell",
-   "pos": "WR",
-   "team": "NYJ",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Locked-in role: 84% of snaps and 16% target share last week, averaging 10.6 pts in your scoring.",
-   "drop": "Ollie Gordon II (RB)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 14.5,
-      "snap": 65,
-      "targets": 4,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 6.6,
-      "snap": 84,
-      "targets": 6,
-      "carries": 0,
-      "rz": 1
-     }
-    ],
-    "proj": 7.8,
-    "avg": 10.6,
-    "adds_24h": 45088,
-    "opponent": "@ ARI",
-    "score": 50.4
-   }
-  },
-  {
-   "rank": 7,
-   "player_id": "11237",
-   "name": "Jacob Saylors",
-   "pos": "RB",
-   "team": "DET",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Starter Sione Vaki was ruled Out (Ribs) Monday; Saylors is next on the depth chart.",
-   "drop": "Ollie Gordon II (RB) \u2014 close call",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": "2026-12-14T22:25:51.255000+00:00",
-   "trending_spike": false,
-   "opportunity": true,
-   "replaces": null,
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 0.0,
-      "snap": 0,
-      "targets": 0,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 13,
-      "pts": 0.0,
-      "snap": 3,
-      "targets": 0,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 1.0,
-      "snap": 15,
-      "targets": 1,
-      "carries": 1,
-      "rz": 1
-     }
-    ],
-    "proj": 0.2,
-    "avg": 0.3,
-    "adds_24h": 0,
-    "opponent": "@ MIN",
-    "score": 48.6
-   }
-  },
-  {
-   "rank": 8,
-   "player_id": "3155",
-   "name": "Laquon Treadwell",
-   "pos": "WR",
-   "team": "IND",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Role is growing: 83% of snaps last week (up from 77%) with 7 targets.",
-   "drop": "Ollie Gordon II (RB)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 1.7,
-      "snap": 77,
-      "targets": 3,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 8.1,
-      "snap": 83,
-      "targets": 7,
-      "carries": 0,
-      "rz": 1
-     }
-    ],
-    "proj": 6.2,
-    "avg": 4.9,
-    "adds_24h": 0,
-    "opponent": "@ TEN",
-    "score": 47.0
-   }
-  },
-  {
-   "rank": 9,
-   "player_id": "13276",
-   "name": "Omar Cooper Jr.",
-   "pos": "WR",
-   "team": "NYJ",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Projects 9.1 pts next week @ ARI in your scoring.",
-   "drop": "Ollie Gordon II (RB)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 14,
-      "pts": 3.4,
-      "snap": 77,
-      "targets": 5,
-      "carries": 0,
-      "rz": 0
-     }
-    ],
-    "proj": 9.1,
-    "avg": 3.4,
-    "adds_24h": 93008,
-    "opponent": "@ ARI",
-    "score": 46.4
-   }
-  },
-  {
-   "rank": 10,
    "player_id": "6865",
    "name": "Colby Parkinson",
    "pos": "TE",
@@ -492,10 +163,15 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Streaming option: projects 6.2 pts vs DAL, 1.0 more than your current TE.",
+   "reason": "Streaming option: projects 6.4 pts vs DAL, 1.4 more than your current TE.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
+   "tags": [
+    {
+     "kind": "up",
+     "text": "\u25b2 moved up"
+    }
+   ],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -527,67 +203,15 @@
       "rz": 1
      }
     ],
-    "proj": 6.2,
+    "proj": 6.4,
     "avg": 4.0,
-    "adds_24h": 55098,
+    "adds_24h": 39492,
     "opponent": "vs DAL",
-    "score": 45.0
+    "score": 47.8
    }
   },
   {
-   "rank": 11,
-   "player_id": "12718",
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "team": "LAR",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Locked-in role: 97% of snaps and 21% target share last week, averaging 7.0 pts in your scoring.",
-   "drop": "Ollie Gordon II (RB) \u2014 close call",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 8.9,
-      "snap": 90,
-      "targets": 5,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 13,
-      "pts": 4.8,
-      "snap": 92,
-      "targets": 4,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 7.2,
-      "snap": 97,
-      "targets": 7,
-      "carries": 0,
-      "rz": 0
-     }
-    ],
-    "proj": 6.5,
-    "avg": 7.0,
-    "adds_24h": 0,
-    "opponent": "vs DAL",
-    "score": 44.2
-   }
-  },
-  {
-   "rank": 12,
+   "rank": 4,
    "player_id": "12502",
    "name": "Gunnar Helm",
    "pos": "TE",
@@ -599,7 +223,12 @@
    "reason": "Locked-in role: 84% of snaps and 26% target share last week, averaging 4.8 pts in your scoring.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
+   "tags": [
+    {
+     "kind": "up",
+     "text": "\u25b2 moved up"
+    }
+   ],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -631,15 +260,15 @@
       "rz": 2
      }
     ],
-    "proj": 5.4,
+    "proj": 5.3,
     "avg": 4.8,
-    "adds_24h": 57127,
+    "adds_24h": 43540,
     "opponent": "vs IND",
-    "score": 43.9
+    "score": 45.7
    }
   },
   {
-   "rank": 13,
+   "rank": 5,
    "player_id": "8210",
    "name": "Chig Okonkwo",
    "pos": "TE",
@@ -648,10 +277,15 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Streaming option: projects 7.0 pts vs ATL, 1.9 more than your current TE.",
+   "reason": "Streaming option: projects 7.0 pts vs ATL, 2.0 more than your current TE.",
    "drop": "Ollie Gordon II (RB) \u2014 close call",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
+   "tags": [
+    {
+     "kind": "up",
+     "text": "\u25b2 moved up"
+    }
+   ],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -687,63 +321,174 @@
     "avg": 3.2,
     "adds_24h": 0,
     "opponent": "vs ATL",
-    "score": 40.8
+    "score": 42.7
    }
   },
   {
-   "rank": 14,
-   "player_id": "11628",
-   "name": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "team": "HOU",
+   "rank": 6,
+   "player_id": "7002",
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "team": "NO",
    "injury": null,
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Role is growing: 77% of snaps last week (up from 60%) with 8 targets.",
-   "drop": "Ollie Gordon II (RB) \u2014 close call",
+   "reason": "Role is growing: 65% of snaps last week (up from 33%) with 8 targets.",
+   "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
+   "tags": [
+    {
+     "kind": "up",
+     "text": "\u25b2 moved up"
+    }
+   ],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
-   "replaces": "9487",
+   "replaces": null,
    "stats": {
     "weeks": [
      {
-      "week": 12,
-      "pts": 14.3,
-      "snap": 68,
-      "targets": 4,
-      "carries": 0,
-      "rz": 0
-     },
-     {
       "week": 13,
-      "pts": 6.8,
-      "snap": 52,
-      "targets": 6,
+      "pts": 0.8,
+      "snap": 33,
+      "targets": 2,
       "carries": 0,
       "rz": 1
      },
      {
       "week": 14,
-      "pts": 6.3,
-      "snap": 77,
+      "pts": 10.0,
+      "snap": 65,
       "targets": 8,
       "carries": 0,
-      "rz": 1
+      "rz": 0
      }
     ],
-    "proj": 6.2,
-    "avg": 9.1,
+    "proj": 5.8,
+    "avg": 5.4,
     "adds_24h": 0,
-    "opponent": "vs JAX",
-    "score": 40.7
+    "opponent": "@ TB",
+    "score": 42.1
    }
   },
   {
-   "rank": 15,
+   "rank": 7,
+   "player_id": "13317",
+   "name": "Ted Hurst III",
+   "pos": "WR",
+   "team": "TB",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Trending: likely news. Added in 719,694 Sleeper leagues in the last day.",
+   "drop": "Ollie Gordon II (RB)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "down",
+     "text": "\u25bc moved down"
+    }
+   ],
+   "news_iso": "2026-12-14T15:25:47.404000+00:00",
+   "trending_spike": true,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 6.1,
+      "snap": 66,
+      "targets": 6,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 13,
+      "pts": 4.7,
+      "snap": 57,
+      "targets": 3,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "pts": 22.5,
+      "snap": 92,
+      "targets": 9,
+      "carries": 0,
+      "rz": 3
+     }
+    ],
+    "proj": 7.7,
+    "avg": 11.1,
+    "adds_24h": 719694,
+    "opponent": "vs NO",
+    "score": 41.7
+   }
+  },
+  {
+   "rank": 8,
+   "player_id": "12718",
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "team": "LAR",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Locked-in role: 97% of snaps and 21% target share last week, averaging 7.0 pts in your scoring.",
+   "drop": "Ollie Gordon II (RB)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "up",
+     "text": "\u25b2 moved up"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 8.9,
+      "snap": 90,
+      "targets": 5,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 13,
+      "pts": 4.8,
+      "snap": 92,
+      "targets": 4,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "pts": 7.2,
+      "snap": 97,
+      "targets": 7,
+      "carries": 0,
+      "rz": 0
+     }
+    ],
+    "proj": 8.8,
+    "avg": 7.0,
+    "adds_24h": 50373,
+    "opponent": "vs DAL",
+    "score": 40.9
+   }
+  },
+  {
+   "rank": 9,
    "player_id": "1373",
    "name": "Geno Smith",
    "pos": "QB",
@@ -755,7 +500,12 @@
    "reason": "Locked-in role: 100% of snaps and a full-time role last week, averaging 13.7 pts in your scoring.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
+   "tags": [
+    {
+     "kind": "up",
+     "text": "\u25b2 moved up"
+    }
+   ],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -781,269 +531,30 @@
     ],
     "proj": 19.4,
     "avg": 13.7,
-    "adds_24h": 75448,
+    "adds_24h": 75856,
     "opponent": "@ ARI",
     "score": 40.5
    }
   },
   {
-   "rank": 16,
-   "player_id": "7002",
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "team": "NO",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Role is growing: 65% of snaps last week (up from 33%) with 8 targets.",
-   "drop": "Ollie Gordon II (RB)",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": null,
-   "stats": {
-    "weeks": [
-     {
-      "week": 13,
-      "pts": 0.8,
-      "snap": 33,
-      "targets": 2,
-      "carries": 0,
-      "rz": 1
-     },
-     {
-      "week": 14,
-      "pts": 10.0,
-      "snap": 65,
-      "targets": 8,
-      "carries": 0,
-      "rz": 0
-     }
-    ],
-    "proj": 5.9,
-    "avg": 5.4,
-    "adds_24h": 0,
-    "opponent": "@ TB",
-    "score": 40.1
-   }
-  },
-  {
-   "rank": 17,
-   "player_id": "13414",
-   "name": "Kaelon Black",
-   "pos": "RB",
-   "team": "SF",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Role is growing: 24% of snaps last week (up from 17%) with 6 carries and 1 targets.",
-   "drop": "Ollie Gordon II (RB) \u2014 close call",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": null,
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 0.6,
-      "snap": 16,
-      "targets": 0,
-      "carries": 3,
-      "rz": 1
-     },
-     {
-      "week": 13,
-      "pts": 3.6,
-      "snap": 19,
-      "targets": 1,
-      "carries": 6,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 12.5,
-      "snap": 24,
-      "targets": 1,
-      "carries": 6,
-      "rz": 1
-     }
-    ],
-    "proj": 4.8,
-    "avg": 5.6,
-    "adds_24h": 102788,
-    "opponent": "@ LAC",
-    "score": 39.3
-   }
-  },
-  {
-   "rank": 18,
-   "player_id": "3634",
-   "name": "Kalif Raymond",
+   "rank": 10,
+   "player_id": "11762",
+   "name": "Anthony Gould",
    "pos": "WR",
-   "team": "CHI",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Projects 5.8 pts next week @ BUF in your scoring.",
-   "drop": "Ollie Gordon II (RB) \u2014 close call",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 3.5,
-      "snap": 56,
-      "targets": 5,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 13,
-      "pts": 1.8,
-      "snap": 45,
-      "targets": 4,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 13.5,
-      "snap": 48,
-      "targets": 7,
-      "carries": 1,
-      "rz": 0
-     }
-    ],
-    "proj": 5.8,
-    "avg": 6.3,
-    "adds_24h": 0,
-    "opponent": "@ BUF",
-    "score": 38.0
-   }
-  },
-  {
-   "rank": 19,
-   "player_id": "13311",
-   "name": "Chris Bell",
-   "pos": "WR",
-   "team": "MIA",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Role is growing: 85% of snaps last week (up from 73%) with 8 targets.",
-   "drop": "Ollie Gordon II (RB) \u2014 close call",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 3.9,
-      "snap": 71,
-      "targets": 5,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 13,
-      "pts": 9.4,
-      "snap": 74,
-      "targets": 3,
-      "carries": 2,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 4.6,
-      "snap": 85,
-      "targets": 8,
-      "carries": 1,
-      "rz": 0
-     }
-    ],
-    "proj": 4.7,
-    "avg": 6.0,
-    "adds_24h": 0,
-    "opponent": "@ GB",
-    "score": 37.7
-   }
-  },
-  {
-   "rank": 20,
-   "player_id": "10213",
-   "name": "Tre Tucker",
-   "pos": "WR",
-   "team": "LV",
-   "injury": null,
-   "availability": "fa",
-   "availability_label": "Free agent: add now",
-   "claim_by": null,
-   "reason": "Projects 7.7 pts next week vs DEN in your scoring.",
-   "drop": "Ollie Gordon II (RB) \u2014 close call",
-   "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": null,
-   "trending_spike": false,
-   "opportunity": false,
-   "replaces": "9487",
-   "stats": {
-    "weeks": [
-     {
-      "week": 12,
-      "pts": 2.9,
-      "snap": 67,
-      "targets": 2,
-      "carries": 0,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "pts": 17.2,
-      "snap": 72,
-      "targets": 7,
-      "carries": 0,
-      "rz": 0
-     }
-    ],
-    "proj": 7.7,
-    "avg": 10.0,
-    "adds_24h": 0,
-    "opponent": "vs DEN",
-    "score": 37.7
-   }
-  },
-  {
-   "rank": null,
-   "player_id": "9229",
-   "name": "Anthony Richardson Sr.",
-   "pos": "QB",
    "team": "IND",
    "injury": null,
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Locked-in role: 100% of snaps and a full-time role last week, averaging 22.7 pts in your scoring.",
+   "reason": "Locked-in role: 56% of snaps and 17% target share last week, averaging 8.5 pts in your scoring.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
+   "tags": [
+    {
+     "kind": "down",
+     "text": "\u25bc moved down"
+    }
+   ],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -1052,30 +563,30 @@
     "weeks": [
      {
       "week": 12,
-      "pts": 18.4,
-      "snap": 100,
-      "targets": 1,
-      "carries": 13,
-      "rz": 4
+      "pts": 7.1,
+      "snap": 66,
+      "targets": 2,
+      "carries": 0,
+      "rz": 0
      },
      {
       "week": 14,
-      "pts": 27.0,
-      "snap": 100,
-      "targets": 0,
-      "carries": 9,
-      "rz": 1
+      "pts": 9.9,
+      "snap": 56,
+      "targets": 5,
+      "carries": 0,
+      "rz": 2
      }
     ],
-    "proj": 15.2,
-    "avg": 22.7,
-    "adds_24h": 0,
+    "proj": 6.1,
+    "avg": 8.5,
+    "adds_24h": 59276,
     "opponent": "@ TEN",
-    "score": 37.3
+    "score": 39.7
    }
   },
   {
-   "rank": null,
+   "rank": 11,
    "player_id": "12787",
    "name": "Josh Williams",
    "pos": "RB",
@@ -1084,11 +595,16 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 1,889,370 Sleeper leagues in the last day.",
-   "drop": "Ollie Gordon II (RB) \u2014 close call",
+   "reason": "Trending: likely news. Added in 2,787,489 Sleeper leagues in the last day.",
+   "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
-   "news_iso": "2026-12-15T16:20:56.340000+00:00",
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
+   "news_iso": "2026-12-16T04:00:06.623000+00:00",
    "trending_spike": true,
    "opportunity": false,
    "replaces": null,
@@ -1119,15 +635,227 @@
       "rz": 0
      }
     ],
-    "proj": 3.0,
+    "proj": 8.8,
     "avg": 2.1,
-    "adds_24h": 1889370,
+    "adds_24h": 2787489,
     "opponent": "vs NO",
-    "score": 35.1
+    "score": 38.8
    }
   },
   {
-   "rank": null,
+   "rank": 12,
+   "player_id": "12498",
+   "name": "Mason Taylor",
+   "pos": "TE",
+   "team": "NYJ",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Projects 5.9 pts next week @ ARI in your scoring.",
+   "drop": "Ollie Gordon II (RB) \u2014 close call",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 6.5,
+      "snap": 78,
+      "targets": 3,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "pts": 7.4,
+      "snap": 65,
+      "targets": 5,
+      "carries": 0,
+      "rz": 0
+     }
+    ],
+    "proj": 5.9,
+    "avg": 7.0,
+    "adds_24h": 0,
+    "opponent": "@ ARI",
+    "score": 38.8
+   }
+  },
+  {
+   "rank": 13,
+   "player_id": "9229",
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "team": "IND",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Locked-in role: 100% of snaps and a full-time role last week, averaging 22.7 pts in your scoring.",
+   "drop": "Ollie Gordon II (RB)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 18.4,
+      "snap": 100,
+      "targets": 1,
+      "carries": 13,
+      "rz": 4
+     },
+     {
+      "week": 14,
+      "pts": 27.0,
+      "snap": 100,
+      "targets": 0,
+      "carries": 9,
+      "rz": 1
+     }
+    ],
+    "proj": 15.3,
+    "avg": 22.7,
+    "adds_24h": 0,
+    "opponent": "@ TEN",
+    "score": 37.4
+   }
+  },
+  {
+   "rank": 14,
+   "player_id": "3214",
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "team": "NE",
+   "injury": null,
+   "availability": "waivers",
+   "availability_label": "On waivers: claim by Fri 3:00 AM ET",
+   "claim_by": "2026-12-18T03:00:00-05:00",
+   "reason": "Role is growing: 76% of snaps last week (up from 64%) with 6 targets.",
+   "drop": "Ollie Gordon II (RB) \u2014 close call",
+   "advice": "Bid $0\u2013$1 (minimal; 0\u20131% of your $23)",
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 6.3,
+      "snap": 63,
+      "targets": 5,
+      "carries": 0,
+      "rz": 1
+     },
+     {
+      "week": 13,
+      "pts": 10.3,
+      "snap": 66,
+      "targets": 2,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "pts": 5.8,
+      "snap": 76,
+      "targets": 6,
+      "carries": 0,
+      "rz": 0
+     }
+    ],
+    "proj": 5.0,
+    "avg": 7.5,
+    "adds_24h": 0,
+    "opponent": "@ KC",
+    "score": 36.9
+   }
+  },
+  {
+   "rank": 15,
+   "player_id": "10218",
+   "name": "Xavier Hutchinson",
+   "pos": "WR",
+   "team": "HOU",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Trending: likely news. Added in 167,405 Sleeper leagues in the last day.",
+   "drop": "Ollie Gordon II (RB)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "down",
+     "text": "\u25bc moved down"
+    }
+   ],
+   "news_iso": "2026-12-14T16:45:47.817000+00:00",
+   "trending_spike": true,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 1.6,
+      "snap": 79,
+      "targets": 3,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 13,
+      "pts": 10.8,
+      "snap": 80,
+      "targets": 7,
+      "carries": 0,
+      "rz": 1
+     },
+     {
+      "week": 14,
+      "pts": 13.7,
+      "snap": 62,
+      "targets": 10,
+      "carries": 0,
+      "rz": 1
+     }
+    ],
+    "proj": 5.1,
+    "avg": 8.7,
+    "adds_24h": 167405,
+    "opponent": "vs JAX",
+    "score": 36.5
+   }
+  },
+  {
+   "rank": 16,
    "player_id": "4892",
    "name": "Baker Mayfield",
    "pos": "QB",
@@ -1139,7 +867,12 @@
    "reason": "Locked-in role: 100% of snaps and a full-time role last week, averaging 21.8 pts in your scoring.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -1171,15 +904,72 @@
       "rz": 0
      }
     ],
-    "proj": 17.4,
+    "proj": 18.6,
     "avg": 21.8,
     "adds_24h": 0,
     "opponent": "vs NO",
-    "score": 34.7
+    "score": 35.6
    }
   },
   {
-   "rank": null,
+   "rank": 17,
+   "player_id": "4144",
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "team": "GB",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Trending: likely news. Added in 183,589 Sleeper leagues in the last day.",
+   "drop": "Ollie Gordon II (RB) \u2014 close call",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
+   "news_iso": "2026-12-14T16:40:48.159000+00:00",
+   "trending_spike": true,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 0.0,
+      "snap": 13,
+      "targets": 0,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 13,
+      "pts": 0.0,
+      "snap": 12,
+      "targets": 0,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "pts": 0.0,
+      "snap": 59,
+      "targets": 1,
+      "carries": 0,
+      "rz": 0
+     }
+    ],
+    "proj": 5.8,
+    "avg": 0.0,
+    "adds_24h": 183589,
+    "opponent": "vs MIA",
+    "score": 35.4
+   }
+  },
+  {
+   "rank": 18,
    "player_id": "11562",
    "name": "Spencer Rattler",
    "pos": "QB",
@@ -1191,7 +981,12 @@
    "reason": "Locked-in role: 104% of snaps and a full-time role last week, averaging 15.6 pts in your scoring.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [],
+   "tags": [
+    {
+     "kind": "new",
+     "text": "NEW"
+    }
+   ],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -1223,11 +1018,117 @@
       "rz": 2
      }
     ],
-    "proj": 13.4,
+    "proj": 14.2,
     "avg": 15.6,
-    "adds_24h": 99976,
+    "adds_24h": 86968,
     "opponent": "@ TB",
+    "score": 34.8
+   }
+  },
+  {
+   "rank": 19,
+   "player_id": "13414",
+   "name": "Kaelon Black",
+   "pos": "RB",
+   "team": "SF",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Role is growing: 24% of snaps last week (up from 17%) with 6 carries and 1 targets.",
+   "drop": "Ollie Gordon II (RB) \u2014 close call",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "down",
+     "text": "\u25bc moved down"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 0.6,
+      "snap": 16,
+      "targets": 0,
+      "carries": 3,
+      "rz": 1
+     },
+     {
+      "week": 13,
+      "pts": 3.6,
+      "snap": 19,
+      "targets": 1,
+      "carries": 6,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "pts": 12.5,
+      "snap": 24,
+      "targets": 1,
+      "carries": 6,
+      "rz": 1
+     }
+    ],
+    "proj": 5.0,
+    "avg": 5.6,
+    "adds_24h": 95613,
+    "opponent": "@ LAC",
     "score": 34.3
+   }
+  },
+  {
+   "rank": 20,
+   "player_id": "3155",
+   "name": "Laquon Treadwell",
+   "pos": "WR",
+   "team": "IND",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Role is growing: 83% of snaps last week (up from 77%) with 7 targets.",
+   "drop": "Ollie Gordon II (RB)",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [
+    {
+     "kind": "down",
+     "text": "\u25bc moved down"
+    }
+   ],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 1.7,
+      "snap": 77,
+      "targets": 3,
+      "carries": 0,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "pts": 8.1,
+      "snap": 83,
+      "targets": 7,
+      "carries": 0,
+      "rz": 1
+     }
+    ],
+    "proj": 6.3,
+    "avg": 4.9,
+    "adds_24h": 0,
+    "opponent": "@ TEN",
+    "score": 33.9
    }
   },
   {
@@ -1277,7 +1178,7 @@
     ],
     "proj": 8.5,
     "avg": 3.4,
-    "adds_24h": 44108,
+    "adds_24h": 47452,
     "opponent": "vs CLE",
     "score": 30.2
    }
@@ -1332,6 +1233,58 @@
     "adds_24h": 0,
     "opponent": "vs MIA",
     "score": 28.6
+   }
+  },
+  {
+   "rank": null,
+   "player_id": "11643",
+   "name": "Jaylen Wright",
+   "pos": "RB",
+   "team": "MIA",
+   "injury": null,
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
+   "reason": "Role is growing: 45% of snaps last week (up from 20%) with 9 carries and 3 targets.",
+   "drop": "Ollie Gordon II (RB) \u2014 close call",
+   "advice": "No bid needed. Add him directly.",
+   "tags": [],
+   "news_iso": null,
+   "trending_spike": false,
+   "opportunity": false,
+   "replaces": null,
+   "stats": {
+    "weeks": [
+     {
+      "week": 12,
+      "pts": 0.6,
+      "snap": 7,
+      "targets": 1,
+      "carries": 2,
+      "rz": 0
+     },
+     {
+      "week": 13,
+      "pts": 1.4,
+      "snap": 34,
+      "targets": 3,
+      "carries": 4,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "pts": 13.2,
+      "snap": 45,
+      "targets": 3,
+      "carries": 9,
+      "rz": 2
+     }
+    ],
+    "proj": 2.3,
+    "avg": 5.1,
+    "adds_24h": 0,
+    "opponent": "@ GB",
+    "score": 27.4
    }
   },
   {
@@ -1593,12 +1546,12 @@
    "pos": "DEF",
    "team": "DET",
    "injury": null,
-   "availability": "waivers",
-   "availability_label": "On waivers: claim by Thu 3:00 AM ET",
-   "claim_by": "2026-12-17T03:00:00-05:00",
+   "availability": "fa",
+   "availability_label": "Free agent: add now",
+   "claim_by": null,
    "reason": "Projects 6.0 pts next week @ MIN in your scoring.",
    "drop": "HOU D/ST (DEF)",
-   "advice": "Bid $0\u2013$1 (minimal; 0\u20132% of your $23)",
+   "advice": "No bid needed. Add him directly.",
    "tags": [],
    "news_iso": null,
    "trending_spike": false,
@@ -1635,7 +1588,7 @@
     "avg": 7.2,
     "adds_24h": 0,
     "opponent": "@ MIN",
-    "score": 12.3
+    "score": 12.2
    }
   },
   {
@@ -1737,7 +1690,7 @@
     ],
     "proj": 5.9,
     "avg": 1.7,
-    "adds_24h": 47865,
+    "adds_24h": 57230,
     "opponent": "@ TB",
     "score": 11.5
    }
@@ -1753,7 +1706,7 @@
    "player_id": "12495",
    "name": "Ollie Gordon II",
    "pos": "RB",
-   "status": "Out"
+   "status": "Questionable"
   },
   {
    "player_id": "12501",
@@ -1766,12 +1719,6 @@
    "name": "Caleb Douglas",
    "pos": "WR",
    "status": "Questionable"
-  },
-  {
-   "player_id": "3214",
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "status": ""
   },
   {
    "player_id": "3294",
@@ -1825,7 +1772,13 @@
    "player_id": "9487",
    "name": "Parker Washington",
    "pos": "WR",
-   "status": "Out"
+   "status": "Questionable"
+  },
+  {
+   "player_id": "9506",
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "status": ""
   },
   {
    "player_id": "9754",
@@ -1841,10 +1794,9 @@
   }
  ],
  "my_roster_status": {
-  "12495": "Out",
+  "12495": "Questionable",
   "12501": "",
   "13296": "Questionable",
-  "3214": "",
   "3294": "",
   "5119": "",
   "6804": "",
@@ -1853,7 +1805,8 @@
   "8138": "",
   "8146": "",
   "8408": "",
-  "9487": "Out",
+  "9487": "Questionable",
+  "9506": "",
   "9754": "",
   "HOU": ""
  },
@@ -1861,37 +1814,37 @@
   {
    "slot": "QB",
    "player": "Jordan Love",
-   "proj": 22.3
+   "proj": 21.9
   },
   {
    "slot": "RB",
    "player": "James Cook III",
-   "proj": 18.7
+   "proj": 18.9
   },
   {
    "slot": "RB",
-   "player": "Jordan Mason",
-   "proj": 9.4
+   "player": "Sean Tucker",
+   "proj": 12.4
   },
   {
    "slot": "WR",
    "player": "Matthew Golden",
-   "proj": 15.9
+   "proj": 15.8
   },
   {
    "slot": "WR",
    "player": "Garrett Wilson",
-   "proj": 12.8
+   "proj": 12.7
   },
   {
    "slot": "TE",
-   "player": "Hunter Henry",
-   "proj": 5.2
+   "player": "Tommy Tremble",
+   "proj": 5.1
   },
   {
    "slot": "FLEX",
    "player": "DeVonta Smith",
-   "proj": 10.6
+   "proj": 10.4
   },
   {
    "slot": "K",
@@ -1913,22 +1866,18 @@
     "team": "GB",
     "opp": "vs MIA",
     "kickoff_et": "Sun 1:00 PM ET",
-    "proj": 22.3,
-    "adj": 24.0,
-    "delta": 1.7,
+    "proj": 21.9,
+    "adj": 24.6,
+    "delta": 2.6,
     "total": 42.5,
     "spread": "GB -13.5",
     "implied": 28.0,
     "implied_rank": 4,
-    "weather": "37\u00b0F, wind 10 mph (gusts 25)",
+    "weather": "38\u00b0F, wind 7 mph",
     "flags": [
      {
       "text": "Big favorite",
       "kind": ""
-     },
-     {
-      "text": "Windy (15 mph)",
-      "kind": "bad"
      }
     ],
     "injury": "",
@@ -1943,9 +1892,9 @@
     "team": "BUF",
     "opp": "vs CHI",
     "kickoff_et": "Sat 8:20 PM ET",
-    "proj": 18.7,
-    "adj": 22.0,
-    "delta": 3.3,
+    "proj": 18.9,
+    "adj": 22.3,
+    "delta": 3.4,
     "total": 56.5,
     "spread": "BUF -3",
     "implied": 29.8,
@@ -1963,20 +1912,20 @@
     "slot": "RB"
    },
    {
-    "player_id": "8408",
-    "name": "Jordan Mason",
+    "player_id": "9506",
+    "name": "Sean Tucker",
     "pos": "RB",
-    "team": "MIN",
-    "opp": "vs DET",
-    "kickoff_et": "Sun 8:20 PM ET",
-    "proj": 9.4,
-    "adj": 10.2,
-    "delta": 0.9,
-    "total": 45.5,
-    "spread": "MIN -4.5",
-    "implied": 25.0,
-    "implied_rank": 10,
-    "weather": "Dome, no weather",
+    "team": "TB",
+    "opp": "vs NO",
+    "kickoff_et": "Sun 1:00 PM ET",
+    "proj": 12.4,
+    "adj": 13.6,
+    "delta": 1.2,
+    "total": 42.5,
+    "spread": "TB -6.5",
+    "implied": 24.5,
+    "implied_rank": 11,
+    "weather": "63\u00b0F, wind 6 mph",
     "flags": [],
     "injury": "",
     "locked": false,
@@ -1990,22 +1939,18 @@
     "team": "GB",
     "opp": "vs MIA",
     "kickoff_et": "Sun 1:00 PM ET",
-    "proj": 15.9,
-    "adj": 17.1,
-    "delta": 1.2,
+    "proj": 15.8,
+    "adj": 17.6,
+    "delta": 1.9,
     "total": 42.5,
     "spread": "GB -13.5",
     "implied": 28.0,
     "implied_rank": 4,
-    "weather": "37\u00b0F, wind 10 mph (gusts 25)",
+    "weather": "38\u00b0F, wind 7 mph",
     "flags": [
      {
       "text": "Big favorite",
       "kind": ""
-     },
-     {
-      "text": "Windy (15 mph)",
-      "kind": "bad"
      }
     ],
     "injury": "",
@@ -2020,14 +1965,14 @@
     "team": "NYJ",
     "opp": "@ ARI",
     "kickoff_et": "Sun 4:05 PM ET",
-    "proj": 12.8,
-    "adj": 13.3,
+    "proj": 12.7,
+    "adj": 13.1,
     "delta": 0.4,
     "total": 43.5,
     "spread": "NYJ -4.5",
     "implied": 24.0,
-    "implied_rank": 14,
-    "weather": "72\u00b0F, wind 5 mph (retractable roof, may be closed)",
+    "implied_rank": 13,
+    "weather": "71\u00b0F, wind 5 mph (retractable roof, may be closed)",
     "flags": [],
     "injury": "",
     "locked": false,
@@ -2041,14 +1986,14 @@
     "team": "CAR",
     "opp": "vs CIN",
     "kickoff_et": "Sun 1:00 PM ET",
-    "proj": 5.0,
+    "proj": 5.1,
     "adj": 5.4,
     "delta": 0.4,
     "total": 55.5,
     "spread": "CIN -3.5",
     "implied": 26.0,
-    "implied_rank": 7,
-    "weather": "52\u00b0F, wind 5 mph",
+    "implied_rank": 8,
+    "weather": "53\u00b0F, wind 5 mph",
     "flags": [
      {
       "text": "Shootout",
@@ -2061,34 +2006,28 @@
     "slot": "TE"
    },
    {
-    "player_id": "7525",
-    "name": "DeVonta Smith",
-    "pos": "WR",
-    "team": "PHI",
-    "opp": "vs SEA",
-    "kickoff_et": "Sat 5:00 PM ET",
-    "proj": 10.6,
-    "adj": 9.3,
-    "delta": -1.3,
-    "total": 39.5,
-    "spread": "SEA -11.5",
-    "implied": 14.0,
-    "implied_rank": 31,
-    "weather": "41\u00b0F, wind 3 mph",
-    "flags": [
-     {
-      "text": "Low total",
-      "kind": "bad"
-     },
-     {
-      "text": "Big underdog",
-      "kind": ""
-     }
-    ],
+    "player_id": "8408",
+    "name": "Jordan Mason",
+    "pos": "RB",
+    "team": "MIN",
+    "opp": "vs DET",
+    "kickoff_et": "Sun 8:20 PM ET",
+    "proj": 9.4,
+    "adj": 10.1,
+    "delta": 0.7,
+    "total": 44.5,
+    "spread": "MIN -4.5",
+    "implied": 24.5,
+    "implied_rank": 12,
+    "weather": "Dome, no weather",
+    "flags": [],
     "injury": "",
     "locked": false,
     "bye": false,
-    "slot": "FLEX"
+    "slot": "FLEX",
+    "close_with": [
+     "DeVonta Smith"
+    ]
    },
    {
     "player_id": "5119",
@@ -2103,8 +2042,8 @@
     "total": 43.5,
     "spread": "NYJ -4.5",
     "implied": 24.0,
-    "implied_rank": 14,
-    "weather": "72\u00b0F, wind 5 mph (retractable roof, may be closed)",
+    "implied_rank": 13,
+    "weather": "71\u00b0F, wind 5 mph (retractable roof, may be closed)",
     "flags": [],
     "injury": "",
     "locked": false,
@@ -2120,12 +2059,12 @@
     "kickoff_et": "Sun 1:00 PM ET",
     "proj": 8.1,
     "adj": 8.9,
-    "delta": 0.9,
+    "delta": 0.8,
     "total": 42.5,
-    "spread": "HOU -3.5",
-    "implied": 23.0,
-    "implied_rank": 17,
-    "weather": "64\u00b0F, wind 7 mph (retractable roof, may be closed)",
+    "spread": "HOU -3",
+    "implied": 22.8,
+    "implied_rank": 18,
+    "weather": "61\u00b0F, wind 6 mph (retractable roof, may be closed)",
     "flags": [],
     "injury": "",
     "locked": false,
@@ -2147,7 +2086,7 @@
     "total": 51.5,
     "spread": "LAR -3.5",
     "implied": 24.0,
-    "implied_rank": 15,
+    "implied_rank": 14,
     "weather": "Dome, no weather",
     "flags": [
      {
@@ -2164,19 +2103,74 @@
     "bye": false
    },
    {
+    "player_id": "7525",
+    "name": "DeVonta Smith",
+    "pos": "WR",
+    "team": "PHI",
+    "opp": "vs SEA",
+    "kickoff_et": "Sat 5:00 PM ET",
+    "proj": 10.4,
+    "adj": 9.1,
+    "delta": -1.3,
+    "total": 39.5,
+    "spread": "SEA -11.5",
+    "implied": 14.0,
+    "implied_rank": 31,
+    "weather": "40\u00b0F, wind 4 mph",
+    "flags": [
+     {
+      "text": "Low total",
+      "kind": "bad"
+     },
+     {
+      "text": "Big underdog",
+      "kind": ""
+     }
+    ],
+    "injury": "",
+    "locked": false,
+    "bye": false,
+    "close_call": "Close call with Jordan Mason (10.1 vs 9.1)"
+   },
+   {
+    "player_id": "9487",
+    "name": "Parker Washington",
+    "pos": "WR",
+    "team": "JAX",
+    "opp": "@ HOU",
+    "kickoff_et": "Sun 1:00 PM ET",
+    "proj": 9.5,
+    "adj": 8.9,
+    "delta": -0.6,
+    "total": 42.5,
+    "spread": "HOU -3",
+    "implied": 19.8,
+    "implied_rank": 23,
+    "weather": "61\u00b0F, wind 6 mph (retractable roof, may be closed)",
+    "flags": [
+     {
+      "text": "Questionable",
+      "kind": "bad"
+     }
+    ],
+    "injury": "Questionable",
+    "locked": false,
+    "bye": false
+   },
+   {
     "player_id": "9754",
     "name": "Quentin Johnston",
     "pos": "WR",
     "team": "LAC",
     "opp": "vs SF",
     "kickoff_et": "Thu 8:15 PM ET",
-    "proj": 7.1,
-    "adj": 6.9,
+    "proj": 7.3,
+    "adj": 7.1,
     "delta": -0.2,
     "total": 50.5,
     "spread": "SF -10.5",
     "implied": 20.0,
-    "implied_rank": 22,
+    "implied_rank": 21,
     "weather": "Dome, no weather",
     "flags": [
      {
@@ -2203,14 +2197,14 @@
     "team": "MIA",
     "opp": "@ GB",
     "kickoff_et": "Sun 1:00 PM ET",
-    "proj": 7.4,
-    "adj": 6.2,
-    "delta": -1.2,
+    "proj": 7.2,
+    "adj": 6.3,
+    "delta": -0.9,
     "total": 42.5,
     "spread": "GB -13.5",
     "implied": 14.5,
     "implied_rank": 30,
-    "weather": "37\u00b0F, wind 10 mph (gusts 25)",
+    "weather": "38\u00b0F, wind 7 mph",
     "flags": [
      {
       "text": "Questionable",
@@ -2219,46 +2213,9 @@
      {
       "text": "Big underdog",
       "kind": ""
-     },
-     {
-      "text": "Windy (15 mph)",
-      "kind": "bad"
      }
     ],
     "injury": "Questionable",
-    "locked": false,
-    "bye": false
-   },
-   {
-    "player_id": "3214",
-    "name": "Hunter Henry",
-    "pos": "TE",
-    "team": "NE",
-    "opp": "@ KC",
-    "kickoff_et": "Mon 8:15 PM ET",
-    "proj": 5.2,
-    "adj": 4.2,
-    "delta": -1.0,
-    "total": 38.5,
-    "spread": "KC -10.5",
-    "implied": 14.0,
-    "implied_rank": 32,
-    "weather": "57\u00b0F, wind 21 mph (gusts 46)",
-    "flags": [
-     {
-      "text": "Low total",
-      "kind": "bad"
-     },
-     {
-      "text": "Big underdog",
-      "kind": ""
-     },
-     {
-      "text": "Very windy (21 mph)",
-      "kind": "bad"
-     }
-    ],
-    "injury": "",
     "locked": false,
     "bye": false
    },
@@ -2269,57 +2226,34 @@
     "team": "MIA",
     "opp": "@ GB",
     "kickoff_et": "Sun 1:00 PM ET",
-    "proj": 0.0,
-    "adj": 0.0,
-    "delta": 0.0,
+    "proj": 7.7,
+    "adj": 6.2,
+    "delta": -1.5,
     "total": 42.5,
     "spread": "GB -13.5",
     "implied": 14.5,
     "implied_rank": 30,
-    "weather": "37\u00b0F, wind 10 mph (gusts 25)",
+    "weather": "38\u00b0F, wind 7 mph",
     "flags": [
      {
-      "text": "Out",
+      "text": "Questionable",
+      "kind": "bad"
+     },
+     {
+      "text": "Big underdog",
       "kind": "bad"
      }
     ],
-    "injury": "Out",
-    "locked": false,
-    "bye": false
-   },
-   {
-    "player_id": "9487",
-    "name": "Parker Washington",
-    "pos": "WR",
-    "team": "JAX",
-    "opp": "@ HOU",
-    "kickoff_et": "Sun 1:00 PM ET",
-    "proj": 0.0,
-    "adj": 0.0,
-    "delta": 0.0,
-    "total": 42.5,
-    "spread": "HOU -3.5",
-    "implied": 19.5,
-    "implied_rank": 23,
-    "weather": "64\u00b0F, wind 7 mph (retractable roof, may be closed)",
-    "flags": [
-     {
-      "text": "Out",
-      "kind": "bad"
-     }
-    ],
-    "injury": "Out",
+    "injury": "Questionable",
     "locked": false,
     "bye": false
    }
   ],
   "start": [
-   "Tommy Tremble",
-   "DeVonta Smith"
+   "Sean Tucker"
   ],
   "sit": [
-   "Hunter Henry",
-   "Parker Washington"
+   "DeVonta Smith"
   ],
   "empty_slots": 0,
   "games": [
@@ -2345,7 +2279,7 @@
     "spread": "CIN -3.5",
     "away_implied": 29.5,
     "home_implied": 26.0,
-    "weather": "52\u00b0F, wind 5 mph",
+    "weather": "53\u00b0F, wind 5 mph",
     "weather_flags": [],
     "mine": [
      "Tommy Tremble"
@@ -2383,11 +2317,23 @@
     "away": "IND",
     "home": "TEN",
     "kickoff_et": "Sun 1:00 PM ET",
-    "total": 47.5,
-    "spread": "TEN -1.5",
-    "away_implied": 23.0,
-    "home_implied": 24.5,
-    "weather": "53\u00b0F, wind 7 mph",
+    "total": 48.5,
+    "spread": "IND -1.5",
+    "away_implied": 25.0,
+    "home_implied": 23.5,
+    "weather": "54\u00b0F, wind 6 mph",
+    "weather_flags": [],
+    "mine": []
+   },
+   {
+    "away": "DEN",
+    "home": "LV",
+    "kickoff_et": "Sun 4:25 PM ET",
+    "total": 45.5,
+    "spread": "DEN -7",
+    "away_implied": 26.2,
+    "home_implied": 19.2,
+    "weather": "Dome, no weather",
     "weather_flags": [],
     "mine": []
    },
@@ -2395,27 +2341,15 @@
     "away": "DET",
     "home": "MIN",
     "kickoff_et": "Sun 8:20 PM ET",
-    "total": 45.5,
+    "total": 44.5,
     "spread": "MIN -4.5",
-    "away_implied": 20.5,
-    "home_implied": 25.0,
+    "away_implied": 20.0,
+    "home_implied": 24.5,
     "weather": "Dome, no weather",
     "weather_flags": [],
     "mine": [
      "Jordan Mason"
     ]
-   },
-   {
-    "away": "DEN",
-    "home": "LV",
-    "kickoff_et": "Sun 4:25 PM ET",
-    "total": 44.5,
-    "spread": "DEN -6.5",
-    "away_implied": 25.5,
-    "home_implied": 19.0,
-    "weather": "Dome, no weather",
-    "weather_flags": [],
-    "mine": []
    },
    {
     "away": "NYJ",
@@ -2425,7 +2359,7 @@
     "spread": "NYJ -4.5",
     "away_implied": 24.0,
     "home_implied": 19.5,
-    "weather": "72\u00b0F, wind 5 mph (retractable roof, may be closed)",
+    "weather": "71\u00b0F, wind 5 mph (retractable roof, may be closed)",
     "weather_flags": [],
     "mine": [
      "Jason Sanders",
@@ -2440,10 +2374,8 @@
     "spread": "GB -13.5",
     "away_implied": 14.5,
     "home_implied": 28.0,
-    "weather": "37\u00b0F, wind 10 mph (gusts 25)",
-    "weather_flags": [
-     "wind"
-    ],
+    "weather": "38\u00b0F, wind 7 mph",
+    "weather_flags": [],
     "mine": [
      "Ollie Gordon II",
      "Caleb Douglas",
@@ -2456,10 +2388,10 @@
     "home": "HOU",
     "kickoff_et": "Sun 1:00 PM ET",
     "total": 42.5,
-    "spread": "HOU -3.5",
-    "away_implied": 19.5,
-    "home_implied": 23.0,
-    "weather": "64\u00b0F, wind 7 mph (retractable roof, may be closed)",
+    "spread": "HOU -3",
+    "away_implied": 19.8,
+    "home_implied": 22.8,
+    "weather": "61\u00b0F, wind 6 mph (retractable roof, may be closed)",
     "weather_flags": [],
     "mine": [
      "Parker Washington",
@@ -2474,9 +2406,11 @@
     "spread": "TB -6.5",
     "away_implied": 18.0,
     "home_implied": 24.5,
-    "weather": "60\u00b0F, wind 8 mph",
+    "weather": "63\u00b0F, wind 6 mph",
     "weather_flags": [],
-    "mine": []
+    "mine": [
+     "Sean Tucker"
+    ]
    },
    {
     "away": "CLE",
@@ -2486,7 +2420,7 @@
     "spread": "NYG -3",
     "away_implied": 19.2,
     "home_implied": 22.2,
-    "weather": "45\u00b0F, wind 9 mph",
+    "weather": "45\u00b0F, wind 12 mph",
     "weather_flags": [],
     "mine": []
    },
@@ -2498,7 +2432,7 @@
     "spread": "WAS -5.5",
     "away_implied": 18.0,
     "home_implied": 23.5,
-    "weather": "47\u00b0F, wind 8 mph",
+    "weather": "48\u00b0F, wind 9 mph",
     "weather_flags": [],
     "mine": []
    },
@@ -2510,44 +2444,44 @@
     "spread": "SEA -11.5",
     "away_implied": 25.5,
     "home_implied": 14.0,
-    "weather": "41\u00b0F, wind 3 mph",
+    "weather": "40\u00b0F, wind 4 mph",
     "weather_flags": [],
     "mine": [
      "DeVonta Smith"
     ]
    },
    {
+    "away": "BAL",
+    "home": "PIT",
+    "kickoff_et": "Sun 1:00 PM ET",
+    "total": 39.5,
+    "spread": "PIT -2.5",
+    "away_implied": 18.5,
+    "home_implied": 21.0,
+    "weather": "43\u00b0F, wind 11 mph (gusts 26)",
+    "weather_flags": [
+     "wind"
+    ],
+    "mine": []
+   },
+   {
     "away": "NE",
     "home": "KC",
     "kickoff_et": "Mon 8:15 PM ET",
-    "total": 38.5,
+    "total": 37.5,
     "spread": "KC -10.5",
-    "away_implied": 14.0,
-    "home_implied": 24.5,
-    "weather": "57\u00b0F, wind 21 mph (gusts 46)",
+    "away_implied": 13.5,
+    "home_implied": 24.0,
+    "weather": "58\u00b0F, wind 22 mph (gusts 42)",
     "weather_flags": [
      "very_windy",
      "wind"
     ],
-    "mine": [
-     "Hunter Henry"
-    ]
-   },
-   {
-    "away": "BAL",
-    "home": "PIT",
-    "kickoff_et": "Sun 1:00 PM ET",
-    "total": 38.5,
-    "spread": "PIT -2.5",
-    "away_implied": 18.0,
-    "home_implied": 20.5,
-    "weather": "43\u00b0F, wind 10 mph",
-    "weather_flags": [],
     "mine": []
    }
   ],
   "avg_implied": 22.6,
-  "lines_source": "DraftKings",
+  "lines_source": "Draft Kings",
   "has_weather": true
  },
  "trends": {
@@ -2656,7 +2590,7 @@
     "team": "GB",
     "injury": "",
     "trend": "flat",
-    "trend_delta": 2.6,
+    "trend_delta": 2.2,
     "weeks": [
      {
       "week": 9,
@@ -2668,7 +2602,7 @@
       "tgt_share": null,
       "air": 0,
       "car": 1,
-      "car_share": 3,
+      "car_share": 4,
       "rz": 1
      },
      {
@@ -2841,7 +2775,7 @@
     "name": "Ollie Gordon II",
     "pos": "RB",
     "team": "MIA",
-    "injury": "Out",
+    "injury": "Questionable",
     "trend": "down",
     "trend_delta": -8.8,
     "weeks": [
@@ -3024,6 +2958,95 @@
     }
    },
    {
+    "player_id": "9506",
+    "name": "Sean Tucker",
+    "pos": "RB",
+    "team": "TB",
+    "injury": "",
+    "trend": "flat",
+    "trend_delta": 4.8,
+    "weeks": [
+     {
+      "week": 9,
+      "played": true,
+      "pts": 0.0,
+      "xpts": null,
+      "snap": 0,
+      "tgt": 0,
+      "tgt_share": null,
+      "air": 0,
+      "car": 0,
+      "car_share": null,
+      "rz": 0
+     },
+     {
+      "week": 10,
+      "played": false
+     },
+     {
+      "week": 11,
+      "played": true,
+      "pts": 0.0,
+      "xpts": null,
+      "snap": 0,
+      "tgt": 0,
+      "tgt_share": null,
+      "air": null,
+      "car": 0,
+      "car_share": null,
+      "rz": 0
+     },
+     {
+      "week": 12,
+      "played": true,
+      "pts": 1.4,
+      "xpts": 1.2,
+      "snap": 11,
+      "tgt": 1,
+      "tgt_share": 2,
+      "air": 4,
+      "car": 0,
+      "car_share": null,
+      "rz": 0
+     },
+     {
+      "week": 13,
+      "played": true,
+      "pts": 0.0,
+      "xpts": null,
+      "snap": 0,
+      "tgt": 0,
+      "tgt_share": null,
+      "air": 0,
+      "car": 0,
+      "car_share": null,
+      "rz": 0
+     },
+     {
+      "week": 14,
+      "played": true,
+      "pts": 2.4,
+      "xpts": 1.6,
+      "snap": 9,
+      "tgt": 0,
+      "tgt_share": null,
+      "air": 0,
+      "car": 4,
+      "car_share": 19,
+      "rz": 0
+     }
+    ],
+    "season": {
+     "games": 5,
+     "xpts": 2.9,
+     "pts": 4.8,
+     "diff": 1.9,
+     "label": "On track",
+     "kind": "",
+     "text": "Scoring about what his usage is worth."
+    }
+   },
+   {
     "player_id": "12501",
     "name": "Matthew Golden",
     "pos": "WR",
@@ -3197,7 +3220,7 @@
     "name": "Parker Washington",
     "pos": "WR",
     "team": "JAX",
-    "injury": "Out",
+    "injury": "Questionable",
     "trend": "flat",
     "trend_delta": 4.0,
     "weeks": [
@@ -3636,95 +3659,6 @@
      "kind": "",
      "text": "Scoring about what his usage is worth."
     }
-   },
-   {
-    "player_id": "3214",
-    "name": "Hunter Henry",
-    "pos": "TE",
-    "team": "NE",
-    "injury": "",
-    "trend": "flat",
-    "trend_delta": 3.1,
-    "weeks": [
-     {
-      "week": 9,
-      "played": true,
-      "pts": 5.0,
-      "xpts": 3.8,
-      "snap": 49,
-      "tgt": 3,
-      "tgt_share": 8,
-      "air": 27,
-      "car": 0,
-      "car_share": null,
-      "rz": 0
-     },
-     {
-      "week": 10,
-      "played": true,
-      "pts": 3.2,
-      "xpts": 4.1,
-      "snap": 56,
-      "tgt": 3,
-      "tgt_share": 12,
-      "air": 23,
-      "car": 0,
-      "car_share": null,
-      "rz": 0
-     },
-     {
-      "week": 11,
-      "played": false
-     },
-     {
-      "week": 12,
-      "played": true,
-      "pts": 6.3,
-      "xpts": 5.8,
-      "snap": 63,
-      "tgt": 5,
-      "tgt_share": 25,
-      "air": 26,
-      "car": 0,
-      "car_share": null,
-      "rz": 1
-     },
-     {
-      "week": 13,
-      "played": true,
-      "pts": 10.3,
-      "xpts": 2.6,
-      "snap": 66,
-      "tgt": 2,
-      "tgt_share": 8,
-      "air": 18,
-      "car": 0,
-      "car_share": null,
-      "rz": 0
-     },
-     {
-      "week": 14,
-      "played": true,
-      "pts": 5.8,
-      "xpts": 6.8,
-      "snap": 76,
-      "tgt": 6,
-      "tgt_share": 19,
-      "air": 35,
-      "car": 0,
-      "car_share": null,
-      "rz": 0
-     }
-    ],
-    "season": {
-     "games": 13,
-     "xpts": 5.5,
-     "pts": 6.9,
-     "diff": 1.4,
-     "label": "On track",
-     "kind": "",
-     "text": "Scoring about what his usage is worth."
-    }
    }
   ],
   "buy_low": [
@@ -3796,28 +3730,28 @@
    "DEF"
   ],
   "slot_elig": {
+   "K": [
+    "K"
+   ],
+   "QB": [
+    "QB"
+   ],
+   "DEF": [
+    "DEF"
+   ],
+   "TE": [
+    "TE"
+   ],
+   "RB": [
+    "RB"
+   ],
    "FLEX": [
     "RB",
     "TE",
     "WR"
    ],
-   "DEF": [
-    "DEF"
-   ],
-   "RB": [
-    "RB"
-   ],
    "WR": [
     "WR"
-   ],
-   "TE": [
-    "TE"
-   ],
-   "QB": [
-    "QB"
-   ],
-   "K": [
-    "K"
    ]
   },
   "bench_n": 4,
@@ -3852,7 +3786,7 @@
       "pos": "WR",
       "team": "NYG",
       "inj": "",
-      "value": 6074
+      "value": 6145
      },
      {
       "id": "13279",
@@ -3860,7 +3794,7 @@
       "pos": "WR",
       "team": "TEN",
       "inj": "",
-      "value": 4342
+      "value": 4451
      },
      {
       "id": "13345",
@@ -3961,7 +3895,7 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "team": "DET",
-      "inj": "Out",
+      "inj": "Questionable",
       "value": 10256
      },
      {
@@ -3978,7 +3912,7 @@
       "pos": "WR",
       "team": "HOU",
       "inj": "",
-      "value": 6092
+      "value": 5940
      },
      {
       "id": "12527",
@@ -4010,7 +3944,7 @@
       "pos": "WR",
       "team": "MIN",
       "inj": "",
-      "value": 950
+      "value": 960
      },
      {
       "id": "12474",
@@ -4042,7 +3976,7 @@
       "pos": "RB",
       "team": "BAL",
       "inj": "",
-      "value": 363
+      "value": 356
      },
      {
       "id": "12499",
@@ -4112,7 +4046,7 @@
       "pos": "WR",
       "team": "CAR",
       "inj": "",
-      "value": 4134
+      "value": 4084
      },
      {
       "id": "12519",
@@ -4120,7 +4054,7 @@
       "pos": "WR",
       "team": "CHI",
       "inj": "",
-      "value": 3731
+      "value": 3771
      },
      {
       "id": "2133",
@@ -4135,7 +4069,7 @@
       "name": "Kyren Williams",
       "pos": "RB",
       "team": "LAR",
-      "inj": "",
+      "inj": "Questionable",
       "value": 2196
      },
      {
@@ -4144,7 +4078,7 @@
       "pos": "QB",
       "team": "DET",
       "inj": "",
-      "value": 2004
+      "value": 1983
      },
      {
       "id": "9228",
@@ -4159,7 +4093,7 @@
       "name": "Tucker Kraft",
       "pos": "TE",
       "team": "GB",
-      "inj": "Out",
+      "inj": "IR",
       "value": 724
      },
      {
@@ -4167,8 +4101,8 @@
       "name": "Sione Vaki",
       "pos": "RB",
       "team": "DET",
-      "inj": "Out",
-      "value": 416
+      "inj": "Questionable",
+      "value": 424
      },
      {
       "id": "12469",
@@ -4176,7 +4110,7 @@
       "pos": "RB",
       "team": "CLE",
       "inj": "",
-      "value": 394
+      "value": 410
      },
      {
       "id": "TB",
@@ -4208,7 +4142,7 @@
       "pos": "RB",
       "team": "NO",
       "inj": "",
-      "value": 178
+      "value": 175
      },
      {
       "id": "12185",
@@ -4237,8 +4171,8 @@
       "name": "T.J. Hockenson",
       "pos": "TE",
       "team": "MIN",
-      "inj": "",
-      "value": 1411
+      "inj": "Questionable",
+      "value": 1389
      },
      {
       "id": "5872",
@@ -4246,7 +4180,7 @@
       "pos": "WR",
       "team": "SF",
       "inj": "Questionable",
-      "value": 1326
+      "value": 1341
      },
      {
       "id": "11566",
@@ -4254,7 +4188,7 @@
       "pos": "QB",
       "team": "WAS",
       "inj": "",
-      "value": 1252
+      "value": 1270
      },
      {
       "id": "1479",
@@ -4262,7 +4196,7 @@
       "pos": "WR",
       "team": "SF",
       "inj": "",
-      "value": 1064
+      "value": 1056
      },
      {
       "id": "12533",
@@ -4372,7 +4306,7 @@
       "pos": "RB",
       "team": "PIT",
       "inj": "",
-      "value": 3132
+      "value": 3168
      },
      {
       "id": "11620",
@@ -4380,7 +4314,7 @@
       "pos": "WR",
       "team": "CHI",
       "inj": "",
-      "value": 3076
+      "value": 3036
      },
      {
       "id": "9753",
@@ -4391,20 +4325,20 @@
       "value": 2834
      },
      {
-      "id": "10229",
-      "name": "Rashee Rice",
-      "pos": "WR",
-      "team": "KC",
-      "inj": "",
-      "value": 2462
-     },
-     {
       "id": "11635",
       "name": "Ladd McConkey",
       "pos": "WR",
       "team": "LAC",
       "inj": "",
-      "value": 2388
+      "value": 2442
+     },
+     {
+      "id": "10229",
+      "name": "Rashee Rice",
+      "pos": "WR",
+      "team": "KC",
+      "inj": "",
+      "value": 2440
      },
      {
       "id": "2449",
@@ -4412,7 +4346,7 @@
       "pos": "WR",
       "team": "WAS",
       "inj": "",
-      "value": 1966
+      "value": 2016
      },
      {
       "id": "7543",
@@ -4420,7 +4354,7 @@
       "pos": "RB",
       "team": "NO",
       "inj": "",
-      "value": 1761
+      "value": 1786
      },
      {
       "id": "1166",
@@ -4436,7 +4370,7 @@
       "pos": "TE",
       "team": "JAX",
       "inj": "",
-      "value": 661
+      "value": 669
      },
      {
       "id": "13274",
@@ -4490,7 +4424,7 @@
       "pos": "WR",
       "team": "BAL",
       "inj": "",
-      "value": 5934
+      "value": 5864
      },
      {
       "id": "6770",
@@ -4505,7 +4439,7 @@
       "name": "D'Andre Swift",
       "pos": "RB",
       "team": "CHI",
-      "inj": "Out",
+      "inj": "",
       "value": 5282
      },
      {
@@ -4538,7 +4472,7 @@
       "pos": "TE",
       "team": "CHI",
       "inj": "Out",
-      "value": 1128
+      "value": 1110
      },
      {
       "id": "421",
@@ -4546,7 +4480,7 @@
       "pos": "QB",
       "team": "LAR",
       "inj": "",
-      "value": 617
+      "value": 623
      },
      {
       "id": "5859",
@@ -4554,7 +4488,7 @@
       "pos": "WR",
       "team": "NE",
       "inj": "IR",
-      "value": 552
+      "value": 558
      },
      {
       "id": "11834",
@@ -4562,7 +4496,7 @@
       "pos": "WR",
       "team": "NO",
       "inj": "",
-      "value": 456
+      "value": 448
      },
      {
       "id": "3271",
@@ -4616,7 +4550,7 @@
       "pos": "WR",
       "team": "NO",
       "inj": "",
-      "value": 5145
+      "value": 5090
      },
      {
       "id": "11560",
@@ -4640,7 +4574,7 @@
       "pos": "WR",
       "team": "TB",
       "inj": "",
-      "value": 2147
+      "value": 2190
      },
      {
       "id": "13287",
@@ -4648,15 +4582,15 @@
       "pos": "RB",
       "team": "ARI",
       "inj": "IR",
-      "value": 1968
+      "value": 1932
      },
      {
       "id": "12506",
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "team": "CLE",
-      "inj": "",
-      "value": 1886
+      "inj": "Questionable",
+      "value": 1784
      },
      {
       "id": "13281",
@@ -4664,7 +4598,7 @@
       "pos": "WR",
       "team": "NO",
       "inj": "",
-      "value": 1401
+      "value": 1386
      },
      {
       "id": "12518",
@@ -4750,7 +4684,7 @@
       "pos": "RB",
       "team": "LAR",
       "inj": "",
-      "value": 4191
+      "value": 4138
      },
      {
       "id": "2216",
@@ -4758,7 +4692,7 @@
       "pos": "WR",
       "team": "SF",
       "inj": "Questionable",
-      "value": 3672
+      "value": 3634
      },
      {
       "id": "7611",
@@ -4790,7 +4724,7 @@
       "pos": "TE",
       "team": "LV",
       "inj": "",
-      "value": 426
+      "value": 409
      },
      {
       "id": "11624",
@@ -4859,7 +4793,7 @@
       "name": "Bucky Irving",
       "pos": "RB",
       "team": "TB",
-      "inj": "",
+      "inj": "Questionable",
       "value": 7383
      },
      {
@@ -4884,7 +4818,7 @@
       "pos": "RB",
       "team": "JAX",
       "inj": "",
-      "value": 4374
+      "value": 4424
      },
      {
       "id": "9500",
@@ -4924,7 +4858,7 @@
       "pos": "RB",
       "team": "MIN",
       "inj": "",
-      "value": 1104
+      "value": 1125
      },
      {
       "id": "10236",
@@ -4932,7 +4866,7 @@
       "pos": "TE",
       "team": "BUF",
       "inj": "",
-      "value": 906
+      "value": 894
      },
      {
       "id": "5189",
@@ -5009,7 +4943,7 @@
       "name": "Javonte Williams",
       "pos": "RB",
       "team": "DAL",
-      "inj": "Questionable",
+      "inj": "",
       "value": 6398
      },
      {
@@ -5018,7 +4952,7 @@
       "pos": "WR",
       "team": "CIN",
       "inj": "",
-      "value": 6122
+      "value": 6199
      },
      {
       "id": "12507",
@@ -5026,7 +4960,7 @@
       "pos": "RB",
       "team": "LAC",
       "inj": "",
-      "value": 3102
+      "value": 3140
      },
      {
       "id": "9224",
@@ -5050,7 +4984,7 @@
       "pos": "QB",
       "team": "HOU",
       "inj": "",
-      "value": 1893
+      "value": 1918
      },
      {
       "id": "1466",
@@ -5066,7 +5000,7 @@
       "pos": "RB",
       "team": "DEN",
       "inj": "",
-      "value": 873
+      "value": 856
      },
      {
       "id": "6803",
@@ -5074,7 +5008,7 @@
       "pos": "WR",
       "team": "WAS",
       "inj": "",
-      "value": 461
+      "value": 456
      },
      {
       "id": "3451",
@@ -5128,14 +5062,14 @@
       "pos": "WR",
       "team": "GB",
       "inj": "",
-      "value": 5786
+      "value": 5861
      },
      {
       "id": "9487",
       "name": "Parker Washington",
       "pos": "WR",
       "team": "JAX",
-      "inj": "Out",
+      "inj": "Questionable",
       "value": 5108
      },
      {
@@ -5144,7 +5078,7 @@
       "pos": "WR",
       "team": "PHI",
       "inj": "",
-      "value": 4904
+      "value": 4846
      },
      {
       "id": "8146",
@@ -5168,15 +5102,15 @@
       "pos": "QB",
       "team": "GB",
       "inj": "",
-      "value": 2486
+      "value": 2458
      },
      {
       "id": "12495",
       "name": "Ollie Gordon II",
       "pos": "RB",
       "team": "MIA",
-      "inj": "Out",
-      "value": 1090
+      "inj": "Questionable",
+      "value": 1073
      },
      {
       "id": "13296",
@@ -5192,15 +5126,7 @@
       "pos": "RB",
       "team": "MIN",
       "inj": "",
-      "value": 694
-     },
-     {
-      "id": "3214",
-      "name": "Hunter Henry",
-      "pos": "TE",
-      "team": "NE",
-      "inj": "",
-      "value": 418
+      "value": 706
      },
      {
       "id": "HOU",
@@ -5217,6 +5143,14 @@
       "team": "LAC",
       "inj": "",
       "value": 109
+     },
+     {
+      "id": "9506",
+      "name": "Sean Tucker",
+      "pos": "RB",
+      "team": "TB",
+      "inj": "",
+      "value": 92
      },
      {
       "id": "5119",
@@ -5254,14 +5188,14 @@
       "pos": "WR",
       "team": "DAL",
       "inj": "",
-      "value": 5335
+      "value": 5392
      },
      {
       "id": "5967",
       "name": "Tony Pollard",
       "pos": "RB",
       "team": "TEN",
-      "inj": "",
+      "inj": "Questionable",
       "value": 4230
      },
      {
@@ -5270,15 +5204,15 @@
       "pos": "WR",
       "team": "CAR",
       "inj": "",
-      "value": 1782
+      "value": 1764
      },
      {
       "id": "12512",
       "name": "Quinshon Judkins",
       "pos": "RB",
       "team": "CLE",
-      "inj": "Out",
-      "value": 1698
+      "inj": "Questionable",
+      "value": 1723
      },
      {
       "id": "12492",
@@ -5301,8 +5235,8 @@
       "name": "Dallas Goedert",
       "pos": "TE",
       "team": "PHI",
-      "inj": "Out",
-      "value": 332
+      "inj": "Questionable",
+      "value": 328
      },
      {
       "id": "5001",
@@ -5310,7 +5244,7 @@
       "pos": "TE",
       "team": "HOU",
       "inj": "",
-      "value": 156
+      "value": 154
      },
      {
       "id": "LAR",
@@ -5342,7 +5276,7 @@
       "pos": "RB",
       "team": "LAC",
       "inj": "",
-      "value": 89
+      "value": 86
      },
      {
       "id": "KC",
@@ -5376,5 +5310,12 @@
  },
  "site_url": "https://AgbajeF.github.io/FFRec/",
  "job": "free_agent",
- "change_reasons": []
+ "change_reasons": [
+  "Trending spike: Josh Williams is being added everywhere.",
+  "Trending spike: Jonnu Smith is being added everywhere.",
+  "Colby Parkinson entered the top 5 (#3).",
+  "Gunnar Helm entered the top 5 (#4).",
+  "Chig Okonkwo entered the top 5 (#5).",
+  "Your lineup: start Sean Tucker, bench DeVonta Smith."
+ ]
 }
