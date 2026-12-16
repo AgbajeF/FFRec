@@ -22,6 +22,7 @@ class FocusTests(unittest.TestCase):
         text = "Jane Doe is a must add. John Roe was ruled out with an ankle injury."
         self.assertEqual(s._focus(text, "Jane Doe", "Doe"), "Jane Doe is a must add.")
         self.assertEqual(s._focus("Nothing about him here", "Jane Doe", "Doe"), "")
+        self.assertEqual(s._focus("Mariota and Doe rise", "Jane Doe", "Doe"), "")
 
 
 class NewsFilterTests(unittest.TestCase):

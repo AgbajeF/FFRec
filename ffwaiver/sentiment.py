@@ -117,7 +117,8 @@ def _mentions(text, full, last):
 def _focus(text, full, last):
     """Only the sentences that name the player, so a post about five players
     doesn't hand one player's bad news to the other four. '' if he isn't named."""
-    if not _mentions(text, full, last):
+    # The full name must appear somewhere; a bare "Smith" could be anyone.
+    if full.lower() not in (text or "").lower():
         return ""
     parts = [x for x in re.split(r"(?<=[.!?\n])\s+|\n+", text or "") if x.strip()]
     keep = [x for x in parts if _mentions(x, full, last)]
