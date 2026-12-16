@@ -415,6 +415,7 @@ def build(league_id, league, rosters, users, players, my_roster, cur_week, ids_c
         "source": source,
         "notices": notices,
         "deadline": deadline if deadline and deadline < 99 else None,
+        "past_deadline": past_deadline,
         "slots": slots,
         "slot_elig": {s: sorted(SLOT_ELIG[s]) for s in set(slots)},
         "bench_n": BENCH_N, "bench_w": BENCH_W, "decay": DECAY, "fair_pct": FAIR_PCT,

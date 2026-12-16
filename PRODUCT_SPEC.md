@@ -126,7 +126,8 @@ match that usage.
 - **Sell high:** your own players who are running hot.
 - **Buy low around your league:** players on other teams who have a real role and are due for more.
   Each one shows who owns him and has a **Try a trade** button that opens the trade analyzer with him
-  already selected.
+  already selected. Once your league's trade deadline has passed, the button is hidden, since trades
+  are locked in Sleeper. The list still shows, so you can see who's been unlucky.
 
 ## Trades tab
 
@@ -187,6 +188,10 @@ Newest first.
 - **Show stats** lists the post counts per source and the best and worst quote, with links.
 - Optional Reddit and Bluesky sign-ins can be added as GitHub secrets for more coverage.
 - The ranking itself is unchanged.
+
+### December 16, 2026: No trade button after the deadline
+- On the Trends tab, the **Try a trade** button under **Buy low around your league** no longer shows
+  once your league is past its trade deadline.
 
 ### November 7, 2026: Trends tab
 - New **Trends** tab with week-by-week usage for your players (snaps, targets, target share, air
