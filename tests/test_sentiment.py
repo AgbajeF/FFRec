@@ -24,6 +24,12 @@ class FocusTests(unittest.TestCase):
         self.assertEqual(s._focus("Nothing about him here", "Jane Doe", "Doe"), "")
 
 
+class NewsFilterTests(unittest.TestCase):
+    def test_comparison_templates_are_skipped(self):
+        self.assertTrue(s._TEMPLATE.search("AJ Barner or Anthony Gould: Who Should I Pick Up?"))
+        self.assertFalse(s._TEMPLATE.search("Gunnar Helm: Must-Add Waiver Wire Pickup for Week 15?"))
+
+
 class BlendTests(unittest.TestCase):
     def items(self, texts, source="News"):
         return [{"text": t, "source": source} for t in texts]
@@ -39,6 +45,12 @@ class BlendTests(unittest.TestCase):
         r = s.blend(self.items(["bust, fade him", "committee, demoted", "ruled out, placed on IR",
                                 "droppable, stay away"]), adds=50, drops=3000)
         self.assertEqual(r["thumb"], s.DOWN)
+
+    def test_one_site_cannot_outvote_everyone(self):
+        flood = [{"text": "must add breakout", "source": "SpamSite"}] * 20
+        others = [{"text": "bust, fade him", "source": f"Site{i}"} for i in range(4)]
+        r = s.blend(flood + others)
+        self.assertLess(r["score"], 60)
 
     def test_quiet_when_little_chatter(self):
         r = s.blend(self.items(["must add"]))

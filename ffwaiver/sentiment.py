@@ -134,6 +134,10 @@ def _search_name(p):
 
 # ---------------------------------------------------------------------------- sources
 
+# "A or B: Who Should I Start?" pages are comparison templates, not opinions about one player.
+_TEMPLATE = re.compile(r"who should i (start|sit|pick ?up|add|drop|trade)|\bor\b[^:]{0,80}:\s*who\b", re.I)
+
+
 def google_news(full, team, now):
     """Fantasy headlines from the last week. Returns [{text, source, url, when}]."""
     q = f'"{full}" fantasy when:{LOOKBACK_DAYS}d'
@@ -152,7 +156,12 @@ def google_news(full, team, now):
             when = None
         if when and now - when > timedelta(days=LOOKBACK_DAYS):
             continue
-        out.append({"text": title, "source": src, "url": it.findtext("link") or "", "when": when})
+        if _TEMPLATE.search(title):
+            continue
+        # Auto-generated question headlines ("X: Must-Add Pickup for Week 15?") say less than
+        # a real take, so they count less.
+        out.append({"text": title, "source": src, "url": it.findtext("link") or "", "when": when,
+                    "weight": 0.5 if title.rstrip().endswith("?") else 1.0})
     return out[:40]
 
 
@@ -275,14 +284,19 @@ def blend(items, adds=0, drops=0):
     """items: [{text, source, weight?}] already filtered to this player. Returns the summary dict."""
     by_src = {}
     scored = []
+    per_pub = {}
     for it in items:
         s = score_text(it["text"])
+        pub = (it.get("source") or "").lower()
+        per_pub[pub] = per_pub.get(pub, 0) + 1
         src = "Reddit" if it["source"] == "Reddit" else "Bluesky" if it["source"] == "Bluesky" else "News"
         b = by_src.setdefault(src, {"n": 0, "sum": 0.0, "w": 0.0, "pos": 0, "neg": 0})
         b["n"] += 1
         if s is None:
             continue
         w = it.get("weight", 1.0)
+        if it["source"] not in ("Bluesky", "Reddit") and per_pub[pub] > 3:
+            w *= 0.1       # one site's many pages shouldn't outvote everyone else
         b["sum"] += s * w
         b["w"] += w
         if s > 0.15:
