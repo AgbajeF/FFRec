@@ -178,7 +178,12 @@ def _bsky_token():
     return token
 
 
+_BSKY_DOWN = {}
+
+
 def bluesky(full, now):
+    if _BSKY_DOWN.get("down"):
+        return None   # it refused once this run; don't keep asking
     since = (now - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
     params = {"q": f'"{full}"', "limit": 50, "sort": "latest", "since": since}
     token = _bsky_token()
@@ -188,7 +193,11 @@ def bluesky(full, now):
         with urllib.request.urlopen(req, timeout=20) as r:
             data = json.loads(r.read())
     else:
-        data = get_json("https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts", params, timeout=20, retries=1)
+        try:
+            data = get_json("https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts", params, timeout=20, retries=0)
+        except FetchError:
+            _BSKY_DOWN["down"] = True
+            raise
     out = []
     for post in data.get("posts") or []:
         rec = post.get("record") or {}
@@ -333,7 +342,8 @@ def gather(picks, players, now, log=print):
     if not adds and not drops:
         notices.append("Community sentiment: Sleeper add/drop counts unavailable.")
 
-    status = {"news": 0, "news_fail": 0, "bsky": 0, "bsky_fail": 0, "reddit": 0, "reddit_fail": 0, "reddit_off": 0}
+    status = {"news": 0, "news_fail": 0, "bsky": 0, "bsky_fail": 0, "bsky_off": 0,
+              "reddit": 0, "reddit_fail": 0, "reddit_off": 0}
 
     def one(pick):
         pid = pick["player_id"]
@@ -366,7 +376,7 @@ def gather(picks, players, now, log=print):
         for pid, summary in ex.map(one, targets):
             out[pid] = summary
     log(f"sentiment: {len(out)} players; news ok {status['news']}/fail {status['news_fail']}, "
-        f"bluesky ok {status['bsky']}/fail {status['bsky_fail']}, "
+        f"bluesky ok {status['bsky']}/fail {status['bsky_fail']}/skipped {status['bsky_off']}, "
         f"reddit ok {status['reddit']}/fail {status['reddit_fail']}/not set up {status['reddit_off']}; "
         f"sleeper adds {len(adds)} drops {len(drops)}")
     counts = {}
@@ -377,7 +387,9 @@ def gather(picks, players, now, log=print):
         m = out.get(pk["player_id"]) or {}
         src = ", ".join(f"{x['name']} {x.get('posts', '')}".strip() for x in m.get("sources") or [])
         log(f"  {pk.get('name')}: {m.get('thumb')} {m.get('score')} ({src})")
+        for q in m.get("quotes") or []:
+            log(f"      {q['tone']}: {q['text'][:110]} [{q['source']}]")
     n = len(targets) or 1
-    if status["news_fail"] > n / 2 and status["bsky_fail"] > n / 2:
+    if status["news_fail"] > n / 2 and status["bsky"] == 0:
         notices.append("Community sentiment is based on Sleeper adds and drops only right now (news and social search unavailable).")
     return out, notices
