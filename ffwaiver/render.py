@@ -279,8 +279,12 @@ function luckRow(r, buy){
   return '<div class="ss-row"><div class="ss-who"><div class="ss-name">' + esc(r.name) + '</div>' +
     '<div class="ss-meta">' + esc(r.pos + ' · ' + r.team + (buy ? ' · ' + r.owner : '')) + '</div>' +
     '<p class="row">' + r.pts + ' pts a game on ' + r.xpts + ' expected over ' + r.games + ' games</p>' +
-    (buy && T ? '<button class="try" data-buy="' + esc(r.player_id) + '" data-rid="' + r.roster_id + '">Try a trade</button>' : '') +
+    (buy && tradesOpen() ? '<button class="try" data-buy="' + esc(r.player_id) + '" data-rid="' + r.roster_id + '">Try a trade</button>' : '') +
     '</div><div class="ss-pts">' + (r.diff > 0 ? '+' : '') + r.diff + '<small>pts a game</small></div></div>';
+}
+// No "Try a trade" once the league's trade deadline has passed (trades are locked in Sleeper).
+function tradesOpen(){
+  return !!T && !T.past_deadline && !(T.deadline && D.week > T.deadline);
 }
 function tryBuy(pid, rid){
   tradeWith = rid; give = new Set(); get = new Set([pid]);
