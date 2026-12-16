@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T13:24:11.353721+00:00",
- "generated_et": "Wed 8:24 AM ET",
+ "generated_at": "2026-12-16T13:33:12.496803+00:00",
+ "generated_et": "Wed 8:33 AM ET",
  "mode": "free_agent",
  "list_type": "free_agent",
  "badge": {
@@ -64,7 +64,7 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 708,132 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 712,824 Sleeper leagues in the last day.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
    "tags": [],
@@ -101,7 +101,7 @@
     ],
     "proj": 6.2,
     "avg": 11.1,
-    "adds_24h": 708132,
+    "adds_24h": 712824,
     "opponent": "vs NO",
     "score": 63.8
    }
@@ -119,12 +119,7 @@
    "reason": "Streaming option: projects 7.2 pts @ WAS, 2.1 more than your current TE.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -158,7 +153,7 @@
     ],
     "proj": 7.2,
     "avg": 4.7,
-    "adds_24h": 53235,
+    "adds_24h": 53718,
     "opponent": "@ WAS",
     "score": 57.3
    }
@@ -173,15 +168,10 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 794,718 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 799,770 Sleeper leagues in the last day.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "down",
-     "text": "\u25bc moved down"
-    }
-   ],
+   "tags": [],
    "news_iso": "2026-12-14T15:25:47.404000+00:00",
    "trending_spike": true,
    "opportunity": false,
@@ -215,7 +205,7 @@
     ],
     "proj": 6.9,
     "avg": 11.1,
-    "adds_24h": 794718,
+    "adds_24h": 799770,
     "opponent": "vs NO",
     "score": 56.6
    }
@@ -259,7 +249,7 @@
     ],
     "proj": 6.0,
     "avg": 8.5,
-    "adds_24h": 62244,
+    "adds_24h": 62594,
     "opponent": "@ TEN",
     "score": 55.0
    }
@@ -274,7 +264,7 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 192,906 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 194,229 Sleeper leagues in the last day.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
    "tags": [],
@@ -311,7 +301,7 @@
     ],
     "proj": 5.1,
     "avg": 8.7,
-    "adds_24h": 192906,
+    "adds_24h": 194229,
     "opponent": "vs JAX",
     "score": 50.8
    }
@@ -355,7 +345,7 @@
     ],
     "proj": 7.8,
     "avg": 10.6,
-    "adds_24h": 44680,
+    "adds_24h": 45088,
     "opponent": "@ ARI",
     "score": 50.4
    }
@@ -425,12 +415,7 @@
    "reason": "Role is growing: 83% of snaps last week (up from 77%) with 7 targets.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -474,12 +459,7 @@
    "reason": "Projects 9.1 pts next week @ ARI in your scoring.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "down",
-     "text": "\u25bc moved down"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -497,7 +477,7 @@
     ],
     "proj": 9.1,
     "avg": 3.4,
-    "adds_24h": 92008,
+    "adds_24h": 93008,
     "opponent": "@ ARI",
     "score": 46.4
    }
@@ -515,12 +495,7 @@
    "reason": "Streaming option: projects 6.2 pts vs DAL, 1.0 more than your current TE.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -554,7 +529,7 @@
     ],
     "proj": 6.2,
     "avg": 4.0,
-    "adds_24h": 54762,
+    "adds_24h": 55098,
     "opponent": "vs DAL",
     "score": 45.0
    }
@@ -658,7 +633,7 @@
     ],
     "proj": 5.4,
     "avg": 4.8,
-    "adds_24h": 56903,
+    "adds_24h": 57127,
     "opponent": "vs IND",
     "score": 43.9
    }
@@ -676,12 +651,7 @@
    "reason": "Streaming option: projects 7.0 pts vs ATL, 1.9 more than your current TE.",
    "drop": "Ollie Gordon II (RB) \u2014 close call",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -733,12 +703,7 @@
    "reason": "Role is growing: 77% of snaps last week (up from 60%) with 8 targets.",
    "drop": "Ollie Gordon II (RB) \u2014 close call",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -790,12 +755,7 @@
    "reason": "Locked-in role: 100% of snaps and a full-time role last week, averaging 13.7 pts in your scoring.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "down",
-     "text": "\u25bc moved down"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -821,7 +781,7 @@
     ],
     "proj": 19.4,
     "avg": 13.7,
-    "adds_24h": 74472,
+    "adds_24h": 75448,
     "opponent": "@ ARI",
     "score": 40.5
    }
@@ -839,12 +799,7 @@
    "reason": "Role is growing: 65% of snaps last week (up from 33%) with 8 targets.",
    "drop": "Ollie Gordon II (RB)",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -922,7 +877,7 @@
     ],
     "proj": 4.8,
     "avg": 5.6,
-    "adds_24h": 101990,
+    "adds_24h": 102788,
     "opponent": "@ LAC",
     "score": 39.3
    }
@@ -940,12 +895,7 @@
    "reason": "Projects 5.8 pts next week @ BUF in your scoring.",
    "drop": "Ollie Gordon II (RB) \u2014 close call",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -997,12 +947,7 @@
    "reason": "Role is growing: 85% of snaps last week (up from 73%) with 8 targets.",
    "drop": "Ollie Gordon II (RB) \u2014 close call",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "up",
-     "text": "\u25b2 moved up"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -1054,12 +999,7 @@
    "reason": "Projects 7.7 pts next week vs DEN in your scoring.",
    "drop": "Ollie Gordon II (RB) \u2014 close call",
    "advice": "No bid needed. Add him directly.",
-   "tags": [
-    {
-     "kind": "down",
-     "text": "\u25bc moved down"
-    }
-   ],
+   "tags": [],
    "news_iso": null,
    "trending_spike": false,
    "opportunity": false,
@@ -1144,7 +1084,7 @@
    "availability": "fa",
    "availability_label": "Free agent: add now",
    "claim_by": null,
-   "reason": "Trending: likely news. Added in 1,844,865 Sleeper leagues in the last day.",
+   "reason": "Trending: likely news. Added in 1,889,370 Sleeper leagues in the last day.",
    "drop": "Ollie Gordon II (RB) \u2014 close call",
    "advice": "No bid needed. Add him directly.",
    "tags": [],
@@ -1181,7 +1121,7 @@
     ],
     "proj": 3.0,
     "avg": 2.1,
-    "adds_24h": 1844865,
+    "adds_24h": 1889370,
     "opponent": "vs NO",
     "score": 35.1
    }
@@ -1285,7 +1225,7 @@
     ],
     "proj": 13.4,
     "avg": 15.6,
-    "adds_24h": 99224,
+    "adds_24h": 99976,
     "opponent": "@ TB",
     "score": 34.3
    }
@@ -1337,7 +1277,7 @@
     ],
     "proj": 8.5,
     "avg": 3.4,
-    "adds_24h": 43588,
+    "adds_24h": 44108,
     "opponent": "vs CLE",
     "score": 30.2
    }
@@ -1797,7 +1737,7 @@
     ],
     "proj": 5.9,
     "avg": 1.7,
-    "adds_24h": 47285,
+    "adds_24h": 47865,
     "opponent": "@ TB",
     "score": 11.5
    }
@@ -3843,6 +3783,7 @@
    "Your league's trade deadline (week 12) has passed."
   ],
   "deadline": 12,
+  "past_deadline": true,
   "slots": [
    "QB",
    "RB",
@@ -3855,28 +3796,28 @@
    "DEF"
   ],
   "slot_elig": {
-   "QB": [
-    "QB"
-   ],
-   "WR": [
-    "WR"
-   ],
-   "DEF": [
-    "DEF"
-   ],
-   "TE": [
-    "TE"
-   ],
    "FLEX": [
     "RB",
     "TE",
     "WR"
    ],
-   "K": [
-    "K"
+   "DEF": [
+    "DEF"
    ],
    "RB": [
     "RB"
+   ],
+   "WR": [
+    "WR"
+   ],
+   "TE": [
+    "TE"
+   ],
+   "QB": [
+    "QB"
+   ],
+   "K": [
+    "K"
    ]
   },
   "bench_n": 4,
