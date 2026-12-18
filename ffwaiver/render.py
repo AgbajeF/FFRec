@@ -52,6 +52,10 @@ main{max-width:640px;margin:0 auto;padding:16px 16px 48px}
 .pill.fa{background:var(--fa);color:var(--fa-text)} .pill.waivers{background:var(--wv);color:var(--wv-text)}
 .pill.new{background:var(--blue);color:#fff} .pill.up{color:var(--up)} .pill.down{color:var(--down)}
 .pill.news{background:var(--news-bg);color:var(--news)}
+.pill.mood-up{background:var(--fa);color:var(--fa-text)} .pill.mood-down{background:var(--red-bg);color:var(--down)}
+.pill.mood-mid{background:var(--tag)} .pill.mood-quiet{background:var(--tag);color:var(--muted);font-weight:600}
+.thumb{display:inline-block;margin-right:4px} .thumb.mid{transform:rotate(-90deg)}
+.quote{font-style:italic} .quote a{color:var(--blue)}
 .reason{margin:12px 0 0;font-size:18px}
 .row{margin:10px 0 0;font-size:16px;color:var(--muted)} .row strong{color:var(--text)}
 .more-btn,.stats-btn{min-height:44px;border:0;background:none;color:var(--blue);font-weight:600;font-size:16px;font-family:inherit;padding:8px 0;cursor:pointer}
@@ -168,6 +172,25 @@ function ago(iso){
   return Math.round(m / 1440) + 'd ago';
 }
 
+const MOOD_WORD = {up: 'Thumbs up', mid: 'Mixed', down: 'Thumbs down', quiet: 'Quiet'};
+function moodPill(m){
+  if (!m) return '';
+  if (m.thumb === 'quiet') return '<span class="pill mood-quiet" title="Not enough community chatter to judge">Crowd: quiet</span>';
+  return '<span class="pill mood-' + m.thumb + '" title="Community sentiment score, 0 to 100">' +
+    '<span class="thumb ' + m.thumb + '" aria-hidden="true">' + (m.thumb === 'down' ? '👎' : '👍') + '</span>Crowd: ' + MOOD_WORD[m.thumb] + ' · ' + m.score + '</span>';
+}
+function moodDetail(m){
+  if (!m) return '';
+  const src = (m.sources || []).map(x => x.name === 'Sleeper'
+    ? 'Sleeper 24h: ' + (x.adds || 0).toLocaleString() + ' adds, ' + (x.drops || 0).toLocaleString() + ' drops'
+    : x.name + ': ' + x.posts + ' post' + (x.posts === 1 ? '' : 's') + ' (' + x.positive + ' positive, ' + x.negative + ' negative)');
+  const head = '<div>Community, last 7 days: <strong>' + (m.thumb === 'quiet' ? 'not enough chatter yet' : MOOD_WORD[m.thumb] + ' (' + m.score + '/100)') + '</strong>' +
+    (src.length ? '<br>' + src.map(esc).join(' · ') : '') + '</div>';
+  const q = (m.quotes || []).map(x => '<div class="quote">' + (x.tone === 'up' ? '👍 ' : '👎 ') + '"' + esc(x.text) + '" ' +
+    (/^https:\/\//.test(x.url || '') ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.source) + '</a>' : '(' + esc(x.source) + ')') + '</div>').join('');
+  return head + q;
+}
+
 function card(p, n){
   const tags = (p.tags || []).map(t => '<span class="pill ' + t.kind + '">' + esc(t.text) + '</span>').join('');
   const news = p.news_iso ? '<span class="pill news">NEWS · ' + ago(p.news_iso) + '</span>' : '';
@@ -185,13 +208,13 @@ function card(p, n){
     '<div class="top"><div class="rank">' + n + '</div><div class="who">' +
       '<div class="name">' + esc(p.name) + '</div>' +
       '<div class="meta">' + esc(p.pos) + ' · ' + esc(p.team) + inj + '</div></div></div>' +
-    '<div class="pills"><span class="pill ' + p.availability + '">' + esc(p.availability === 'fa' ? 'Free agent' : 'On waivers') + '</span>' + tags + news + '</div>' +
+    '<div class="pills"><span class="pill ' + p.availability + '">' + esc(p.availability === 'fa' ? 'Free agent' : 'On waivers') + '</span>' + tags + news + moodPill(p.sentiment) + '</div>' +
     '<p class="reason">' + esc(p.reason) + '</p>' +
     (p.availability === 'fa' ? '' : '<p class="row">' + esc(p.availability_label) + '</p>') +
     (p.drop ? '<p class="row">Drop: <strong>' + esc(p.drop) + '</strong></p>' : '') +
     '<p class="row"><strong>' + esc(p.advice) + '</strong></p>' +
     '<button class="stats-btn" aria-expanded="false">Show stats</button>' +
-    '<div class="stats" hidden>' + (wk || '<div>No recent games.</div>') + extra + '</div>' +
+    '<div class="stats" hidden>' + (wk || '<div>No recent games.</div>') + extra + moodDetail(p.sentiment) + '</div>' +
   '</article>';
 }
 

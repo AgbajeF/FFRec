@@ -50,6 +50,39 @@ A ranked list of available players, built for your roster rather than a generic 
   beat your weakest starter.
 - **For each player:** whether he's a free agent or on waivers, a suggested FAAB bid range, and who
   to drop.
+- **Crowd thumbs (community sentiment):** a 👍 thumbs up, sideways thumb (mixed) or 👎 thumbs down,
+  with a 0 to 100 score, showing how the fantasy community feels about the player this week. See
+  "Community sentiment" below.
+
+### Community sentiment
+
+Added December 16, 2026. For every player on the waiver list, the site reads the last 7 days of:
+
+- **Fantasy news and blog headlines** found through Google News (FantasyPros, Rotoballer, PFF, team
+  sites and others).
+- **Bluesky posts** that name the player.
+- **Reddit r/fantasyfootball posts**, only if Reddit keys are added (Reddit blocks anonymous reading).
+- **Sleeper adds and drops** in the last 24 hours, meaning what managers are actually doing.
+
+Each headline or post is checked against a fantasy football word list. Words like "must add",
+"breakout", "workhorse" and "bigger role" count as positive. Words like "bust", "fade", "committee",
+"demoted" and "ruled out" count as negative. "Not a must add" counts as negative. When a post names
+several players, only the sentences about this player count. The sources are blended into one score,
+and a source counts for more the more posts it has. Sleeper's add and drop balance counts too, but
+less than the chatter, because almost every waiver target is being added more than dropped.
+
+| Score | Thumb |
+|---|---|
+| 60 to 100 | 👍 Thumbs up |
+| 41 to 59 | Sideways thumb (mixed) |
+| 0 to 40 | 👎 Thumbs down |
+
+If there are fewer than 3 opinionated posts and no Sleeper signal, the card says **Crowd: quiet**
+instead of guessing. Tapping **Show stats** shows how many posts came from each source, how many
+leaned positive or negative, and the most positive and most negative quote with a link.
+
+The thumbs don't change the ranking. Word-list sentiment is noisy, and the ranking already counts
+Sleeper trending adds. X (Twitter) isn't read because it has no free way to search posts.
 
 ## Start/Sit tab
 
@@ -111,7 +144,8 @@ FantasyCalc where it's available.
 
 ## Where the data comes from
 
-Every source is free and needs no account or API key.
+Every source is free. Only the optional Reddit and Bluesky sign-ins need keys, and the site works
+without them.
 
 | Source | Used for |
 |---|---|
@@ -123,6 +157,10 @@ Every source is free and needs no account or API key.
 | Open-Meteo | Game-time weather forecast for outdoor stadiums |
 | FantasyPros (via DynastyProcess) | Trade values |
 | FantasyCalc | Trade values, when available |
+| Google News (RSS) | Fantasy headlines for community sentiment |
+| Bluesky (public search) | Posts for community sentiment |
+| Sleeper trending adds and drops | Community sentiment |
+| Reddit (optional, needs free API keys) | r/fantasyfootball posts for community sentiment |
 
 If any source is down, the page still builds and shows a short note about what's missing.
 
@@ -143,6 +181,13 @@ These came out of the November 7 brainstorm, in the suggested order:
 ## Change log
 
 Newest first.
+
+### December 16, 2026: Community sentiment thumbs
+- Each waiver pick now shows a **Crowd** thumb (up, mixed or down) with a 0 to 100 score built from
+  the last week of fantasy headlines, Bluesky posts, and Sleeper adds and drops.
+- **Show stats** lists the post counts per source and the best and worst quote, with links.
+- Optional Reddit and Bluesky sign-ins can be added as GitHub secrets for more coverage.
+- The ranking itself is unchanged.
 
 ### December 16, 2026: No trade button after the deadline
 - On the Trends tab, the **Try a trade** button under **Buy low around your league** no longer shows
