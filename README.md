@@ -33,6 +33,20 @@ To turn notifications off again, set `"enabled": false` (or delete the secret).
 Email works the same way: set `notifications.email.enabled` to `true`, fill in `to`,
 and add `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD` secrets (for Gmail use an app password).
 
+### Optional: more sources for the crowd thumbs
+
+The community sentiment thumbs work out of the box with news headlines, Bluesky's public search and
+Sleeper adds and drops. Two optional GitHub secrets add more:
+
+- **Bluesky** (if its public search stops answering): create an app password at
+  *bsky.app → Settings → Privacy and security → App passwords*, then add secrets
+  `BLUESKY_HANDLE` (e.g. `you.bsky.social`) and `BLUESKY_APP_PASSWORD`.
+- **Reddit r/fantasyfootball**: Reddit blocks anonymous reading. Create a "script" app at
+  https://www.reddit.com/prefs/apps (Reddit may ask you to request API access first), then add
+  secrets `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET`.
+
+The run log prints a `sentiment:` line saying which sources answered.
+
 ### Run it by hand
 
 *Actions → Update waiver wire → Run workflow*:
